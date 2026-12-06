@@ -262,7 +262,7 @@ To summarise, **immunisation** reduces the risk of changing interest rates by ma
 By combining these three ideas, Redington immunisation helps companies keep enough assets to cover their liabilities when interest rates change slightly.
 
 
-## Worked Example: Funding a Music Festival
+## My own Worked Example: Funding a Music Festival
 
 An art festival gallery must pay **£10,000 in 3 years** to book a famous artist. The company wants to invest in bonds today so that small changes in interest rates do not prevent it from making this payment.
 
@@ -470,7 +470,7 @@ This shows us that assets have higher convexity than the liabilities, which help
 From the calculations above, we can conclude that the company almost satisfies the first two Redington immunisation conditions, as the present values and durations are very close but not exactly equal. The third condition is satisfied because asset convexity (13.00) is greater than liability convexity (9.00). Therefore, the company is close to achieving immunisation, but its assets are not fully protected against small interest rate changes. 
 
 
-# Worked Example
+# Worked Example from Exercise Sheet
 
 # Exercise 2 - Present Value, Duration, Effective Duration and Convexity
 
@@ -578,7 +578,7 @@ $$
 {c \approx 5.62}
 $$
 
-**Final Answers (a):**
+**Final Answers for Investment A:**
 - Present Value: **£1,370**
 - Duration: **2.32 years**
 - Effective Duration: **2.32 years**
@@ -660,9 +660,104 @@ $$
 {c \approx 12.4}
 $$
 
-**Final Answers (b):**
+**Final Answers for Investment B:**
 
 - Present Value: **£2,610**
 - Duration: **3.49 years**
 - Effective Duration: **3.49 years**
 - Convexity: **12.4**
+
+
+# Exercise 1 - Calculating the Internal Rate of Return (IRR)
+
+An investment costs **£1,000 today** and pays **£500 at the end of Year 2** and **£750 at the end of Year 4**.
+
+Calculate the **internal rate of return (IRR)** of this investment.
+
+### Step 1: Write out the equation for IRR
+
+$$
+1000 = \frac{500}{(1+r)^2} + \frac{750}{(1+r)^4}
+$$
+
+### Step 2: Simplify the Equation
+
+Let:
+
+$$
+x = (1+r)^2
+$$
+
+Therefore:
+
+$$
+1000 = \frac{500}{x} + \frac{750}{x^2}
+$$
+
+We multiply both sides by $x^2$:
+
+$$
+1000x^2 = 500x + 750
+$$
+
+We then divide by 1000 and rearrange:
+
+$$
+x^2 - 0.5x - 0.75 = 0
+$$
+
+### Step 3: Apply the Quadratic Formula
+
+Using:
+
+$$
+x = \frac{-b \pm \sqrt{b^2-4ac}}{2a}
+$$
+
+Here, $a=1$, $b=-0.5$ and $c=-0.75$.
+
+$$
+x = \frac{0.5 \pm \sqrt{(-0.5)^2-4(1)(-0.75)}}{2}
+$$
+
+$$
+x = \frac{0.5 \pm \sqrt{3.25}}{2}
+$$
+
+This gives:
+
+$$
+x = -0.651388 \quad \text{or} \quad x = 1.15139
+$$
+
+Since $x=(1+r)^2>0$, we use the positive solution:
+
+$$
+x = 1.15139
+$$
+
+### Step 4: Calculate the IRR
+
+We then substitute back into $x=(1+r)^2$:
+
+$$
+(1+r)^2 = 1.15139
+$$
+
+We take the square root:
+
+$$
+1+r = \sqrt{1.15139}
+$$
+
+$$
+r = \sqrt{1.15139}-1
+$$
+
+$$
+{r \approx 7.30\%}
+$$
+
+### Conclusion
+
+The investment has an **IRR of approximately 7.30% per year**, to two dp. This shows us the annual interest rate at which the **PV (Present Value)** of future payments equal the initial investment of £1,000. 
