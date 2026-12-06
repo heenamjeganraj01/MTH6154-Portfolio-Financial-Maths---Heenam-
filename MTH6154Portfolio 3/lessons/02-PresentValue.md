@@ -519,9 +519,9 @@ The bicycle-repair business has a positive **NPV of £593** and an **IRR of 13.5
 The other calculations shown above are used to value future payments by determining how much money needs to be deposited in today's time. 
 
 
-#### Solved Exercises 
+# Solved Exercises 
 
-### Exercise 1: Internal Rate of Return (IRR)
+## Exercise 1: Internal Rate of Return (IRR)
 
 ## Question
 
