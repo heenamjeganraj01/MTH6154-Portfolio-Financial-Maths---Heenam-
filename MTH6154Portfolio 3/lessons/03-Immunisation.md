@@ -18,6 +18,7 @@ V(r)=\sum_{i=1}^{n}C_i e^{-rt_i}
 $$
 
 Here, $e^{-rt_i}$ is the discount factor. 
+Here, $n$ is the total number of future payments.
 
 **Important Fact:** When interest rates increase, the present value of positive future payments decreases.
 
@@ -77,7 +78,8 @@ $$
 c=\frac{V''(r)}{V(r)}
 $$
 
-Here, $V''(r)$ is the second derivative of present value.
+Here, $V''(r)$ is the second derivative of present value with respect to the interest rate. This helps us measure how the volatility of the PV changes. 
+
 
 For continuous compounding:
 
@@ -151,6 +153,8 @@ $$
 V(r_0+\varepsilon)\approx V(r_0)+V'(r_0)\varepsilon+\frac{1}{2}V''(r_0)\varepsilon^2
 $$
 
+In the formula, (\varepsilon) represents a small change in the interest rate, hence why (r_0+\varepsilon) is the new interest rate
+
 This has three parts:
 
 - $V(r_0)$ is the original present value.
@@ -166,7 +170,7 @@ V_A(r_0+\varepsilon)-V_L(r_0+\varepsilon)
 \approx\frac{1}{2}V_A(r_0)(c_A-c_L)\varepsilon^2
 $$
 
-Since $\varepsilon^2$ is always greater than zero, having $c_A\geq c_L$ helps ensure assets can still cover the liability cost after interest rate fluctuation. 
+Since $\varepsilon^2$ is always greater than or equal to zero, having $c_A\geq c_L$ helps ensure assets can still cover the liability cost after interest rate fluctuation. 
 
 ### 2.3 Immunisation applied to real-world scenario
 
