@@ -519,4 +519,112 @@ The bicycle-repair business has a positive **NPV of £593** and an **IRR of 13.5
 The other calculations shown above are used to value future payments by determining how much money needs to be deposited in today's time. 
 
 
+#### Solved Exercises 
+
+### Exercise 1: Internal Rate of Return (IRR)
+
+## Question
+
+An investment costs **£1,000** initially and pays **£500** at the end of **year 2** and **£750** at the end of **year 4**. Calculate its **internal rate of return (IRR)**. 
+
+## Cash-flow Timeline 
+
+                               ↑                       ↑
+                              £500                    £750
+                               |                       |
+    -----|----------|----------|----------|------------> Time
+         |          |          |          |            |            
+        t = 0       t = 1      t = 2      t = 3      t = 4      
+         |
+         ↓
+       £1,000
+
+During times t=1 and t=3, nothing withdrawn or given, hence no action on the timeline. 
+
+## Solution 
+
+Definition: As defined previously, the **internal rate of return (IRR)** is the interest rate that makes the **net present value (NPV)** of an investment equal to zero. This means that the present value of the future payments must equal the initial £1,000 investment. 
+
+**Step 1: Write the Equations**
+
+Discount both future payments, so they set back to today using the unknown interest rate \(r\):
+
+$$
+1000 = \frac{500}{(1+r)^2} + \frac{750}{(1+r)^4}
+$$
+
+The powers **2 and 4** represents the years when the payments are received (as shown in the timeline above)
+
+**Step 2: Carry out a substitution**:
+
+We then simply the equation, let: 
+
+$$
+x = (1+r)^2
+$$
+
+Since \((1+r)^4=x^2\), the equation then becomes: 
+
+$$
+1000 = \frac{500}{x} + \frac{750}{x^2}
+$$
+
+We then multiply both sides by \(x^2\), to get:
+
+$$
+1000x^2 = 500x + 750
+$$
+
+We the rearrange and divide by **1000**:
+
+$$
+{x^2 - 0.5x - 0.75 = 0}
+$$
+
+**Step 3: Apply the quadratic formula**
+
+$$
+x = \frac{-b \pm \sqrt{b^2-4ac}}{2a}
+$$
+
+where, \(a=1\), \(b=-0.5\), and \(c=-0.75\).
+
+$$
+x = \frac{0.5 \pm \sqrt{(-0.5)^2-4(1)(-0.75)}}{2}
+$$
+
+$$
+x = \frac{0.5 \pm \sqrt{3.25}}{2}
+$$
+
+This gives:
+
+$$
+x = -0.651388 \quad \text{or} \quad x = 1.151388
+$$
+
+Since \(x=(1+r)^2>0\), we reject the negative solution. 
+
+** Step 4: Calculate the IRR**
+
+The last step is to calculate the IRR. We substitute the positive value into \(x=(1+r)^2\) to get: 
+
+$$
+(1+r)^2 = 1.151388
+$$
+
+We then take the square root and subtract 1:
+
+$$
+r = \sqrt{1.151388}-1
+$$
+
+Therefore, the answer is: 
+
+$$
+{\text{IRR} \approx 7.30\%}
+$$
+
+**Conclusion:** The investment has an annual IRR of approximately **7.30%**, rounded to two dp. This means the present value of its future payment equals the initial **£1,000** investment at this rate we solved.
+
 
