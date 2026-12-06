@@ -668,100 +668,70 @@ $$
 - Convexity: **12.4**
 
 
-# Exercise 1 - Calculating the Internal Rate of Return (IRR)
+## Exercise 3 – Redington Immunisation of a Pension Fund
 
-An investment costs **£1,000 today** and pays **£500 at the end of Year 2** and **£750 at the end of Year 4**.
+A pension fund must pay **£20 million in 10 years** and **£40 million in 15 years**.
 
-Calculate the **internal rate of return (IRR)** of this investment.
+Its assets consist of a **25-year zero-coupon bond** paying £P million and **£Q million held in the bank**. The interest rate is **7% per year, continuously compounded**.
 
-### Step 1: Write out the equation for IRR
+**(a)** Find the values of P and Q needed to achieve first-order immunisation by matching present values and durations.
 
-$$
-1000 = \frac{500}{(1+r)^2} + \frac{750}{(1+r)^4}
-$$
+**(b)** Check whether these values also achieve Redington immunisation by comparing convexities.
 
-### Step 2: Simplify the Equation
+**(c)** Explain why first-order immunisation would not be possible if the fund used 5-year zero-coupon bonds instead.
 
-Let:
+### Part (a): Find P and Q for First-Order Immunisation
 
-$$
-x = (1+r)^2
-$$
+#### Step 1: Calculate the Present Value of Liabilities
 
-Therefore:
+With continuous compounding interest rate, the discount factor is:
 
 $$
-1000 = \frac{500}{x} + \frac{750}{x^2}
+\beta=e^{-0.07}
 $$
 
-We multiply both sides by $x^2$:
+The present value of liabilities is:
 
 $$
-1000x^2 = 500x + 750
+V_L=20\beta^{10}+40\beta^{15}
 $$
 
-We then divide by 1000 and rearrange:
+Substituting:
 
 $$
-x^2 - 0.5x - 0.75 = 0
-$$
-
-### Step 3: Apply the Quadratic Formula
-
-Using:
-
-$$
-x = \frac{-b \pm \sqrt{b^2-4ac}}{2a}
-$$
-
-Here, $a=1$, $b=-0.5$ and $c=-0.75$.
-
-$$
-x = \frac{0.5 \pm \sqrt{(-0.5)^2-4(1)(-0.75)}}{2}
+V_L=20e^{-0.07(10)}+40e^{-0.07(15)}
 $$
 
 $$
-x = \frac{0.5 \pm \sqrt{3.25}}{2}
-$$
-
-This gives:
-
-$$
-x = -0.651388 \quad \text{or} \quad x = 1.15139
-$$
-
-Since $x=(1+r)^2>0$, we use the positive solution:
-
-$$
-x = 1.15139
-$$
-
-### Step 4: Calculate the IRR
-
-We then substitute back into $x=(1+r)^2$:
-
-$$
-(1+r)^2 = 1.15139
-$$
-
-We take the square root:
-
-$$
-1+r = \sqrt{1.15139}
+V_L=9.93+14.00
 $$
 
 $$
-r = \sqrt{1.15139}-1
+{V_L\approx23.9\text{ million}}
+$$
+
+This is the amount the pension fund needs today to cover its future payments.
+
+#### Step 2: Calculate the Duration of Liabilities
+
+
+$$
+\tau_L=\frac{10(20\beta^{10})+15(40\beta^{15})}{V_L}
+$$
+
+We then substitute:
+
+$$
+\tau_L=\frac{10(9.93)+15(14.00)}{23.93}
 $$
 
 $$
-r \approx 7.30\%
+\tau_L\approx\frac{309.28}{23.93}
 $$
 
-### Conclusion
-
-The investment has an **IRR of approximately 7.30% per year**, to two dp. This shows us the annual interest rate at which the **PV (Present Value)** of future payments equal the initial investment of £1,000. 
-
+$$
+{\tau_L\approx12.9\text{ years}}
+$$
 
 
 
