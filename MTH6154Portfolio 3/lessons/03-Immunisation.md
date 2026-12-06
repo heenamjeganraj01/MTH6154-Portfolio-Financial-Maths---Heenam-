@@ -270,16 +270,201 @@ The continuously compounded interest rate is **5% per year**.
 
 The company invests in two zero-coupon bonds:
 
-- **Bond A:** Pays approximately £4,524.19 in Year 1.
-- **Bond B:** Pays approximately £5,525.85 in Year 5.
+- **Bond A:** Pays approximately £4,524 in Year 1.
+- **Bond B:** Pays approximately £5,525 in Year 5.
 
 We want to check whether these bonds can protect the company against small interest rate changes using **Redington immunisation**.
 
 ### Step 1: Draw the Cash-Flow Timeline
 
-         £4,524.19
-         ↑ 
-         |
+         £4,524                         £5,525
+         ↑                                 ↑
+         |                                 |
 |--------|--------|-------|-------|--------|
 t=0      t=1      t=2     |     t=4      t=5
-                            
+                          ↓
+                          £10,000
+
+
+Positive cash flows represent money received from the bonds, and negative cash flows represent payment owed to the artist. 
+
+### Step 2: Calculate the Present Value of the Liability
+
+Under continuous compounding, the formula is:
+
+$$
+V(r)=Ce^{-rt}
+$$
+
+where:
+
+- $C$ = future payment
+- $r$ = interest rate
+- $t$ = time until payment
+
+Substituting $C=10,000$, $r=0.05$ and $t=3$:
+
+$$
+V_L=10,000e^{-0.05(3)}
+$$
+
+$$
+V_L=10,000e^{-0.15}
+$$
+
+$$
+V_L=\pounds8,607.08
+$$
+
+The company needs **£8,607.08 today** to cover its future payment.
+
+### Step 3: Check the First Redington Immunisation** 
+
+The first Redington condition requires:
+
+$$
+V_A(r_0)=V_L(r_0)
+$$
+
+Here, $V_A$ is the present value of assets, $V_L$ is the present value of liabilities, and $r_0$ is the initial interest rate.
+
+We calculate the present value of each bond.
+
+**Bond A:**
+
+$$
+PV_1=4524e^{-0.05(1)}
+$$
+
+$$
+PV_1=\pounds4,303.36
+$$
+
+**Bond B:**
+
+$$
+PV_2=5525e^{-0.05(5)}
+$$
+
+$$
+PV_2=\pounds4,302.87
+$$
+
+Adding both present values:
+
+$$
+V_A=PV_1+PV_2
+$$
+
+$$
+V_A=\pounds8,606.24
+$$
+
+Comparing assets and liabilities:
+
+$$
+V_A-V_L=8,606.24-8,607.08
+$$
+
+$$
+V_A-V_L=-\pounds0.84
+$$
+
+Therefore, the calculations show the assets are worth **£0.84 less than the liabilities**.
+
+Hence, the first condition is nearly satisfied. The first condition of Redington Immunisation states the following: 
+
+$$
+V_A(r_0)=V_L(r_0)
+$$
+
+As it is **£0.84** less, the first condition is met. 
+
+### Step 4: Check the Second Redington Condition
+
+Under continuous compounding, duration is:
+
+$$
+\tau=\frac{\sum_{i=1}^{n}t_iC_ie^{-rt_i}}{V(r)}
+$$
+
+where:
+
+- $t_i$ = time of payment $i$
+- $C_i$ = cash flow received at time $t_i$
+- $n$ = total number of payments
+
+**Asset duration:**
+
+$$
+\tau_A=\frac{1(4303.36)+5(4302.87)}{8606.24}
+$$
+
+$$
+\tau_A\approx3.00\text{ years}
+$$
+
+**Liability duration:**
+
+The company makes one payment in Year 3.
+
+Therefore:
+
+$$
+\tau_L=3.00\text{ years}
+$$
+
+Comparing them both:
+
+$$
+\tau_A\approx\tau_L
+$$
+
+This shows us that the second condition is approximately met. In our example, both durations are approximately **3 years**. 
+
+### Step 5: Check the Third Redington Condition**
+
+Under continuous compounding, convexity is:
+
+$$
+c=\frac{\sum_{i=1}^{n}t_i^2C_ie^{-rt_i}}{V(r)}
+$$
+
+**Asset convexity:**
+
+$$
+c_A=\frac{1^2(4303.36)+5^2(4302.87)}{8606.24}
+$$
+
+$$
+c_A\approx13.00
+$$
+
+**Liability convexity:**
+
+As the liability is a single payment in Year 3:
+
+$$
+c_L=3^2
+$$
+
+$$
+c_L=9.00
+$$
+
+Comparing:
+
+$$
+c_A>c_L
+$$
+
+$$
+13.00>9.00
+$$
+
+**Therefore, the third condition is satisfied.**
+This shows us that assets have higher convexity than the liabilities, which helps us protect them against the fluctuations in the interest rate.
+
+### Conclusion 
+
+From the calculations above, we can conclude that the company almost satisfies the first two Redington immunisation conditions, as the present values and durations are very close but not exactly equal. The third condition is satisfied because asset convexity (13.00) is greater than liability convexity (9.00). Therefore, the company is close to achieving immunisation, but its assets are not fully protected against small interest rate changes. 
