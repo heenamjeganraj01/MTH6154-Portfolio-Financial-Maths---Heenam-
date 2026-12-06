@@ -755,9 +755,12 @@ r = \sqrt{1.15139}-1
 $$
 
 $$
-{r \approx 7.30\%}
+r \approx 7.30\%
 $$
 
 ### Conclusion
 
 The investment has an **IRR of approximately 7.30% per year**, to two dp. This shows us the annual interest rate at which the **PV (Present Value)** of future payments equal the initial investment of £1,000. 
+
+
+
