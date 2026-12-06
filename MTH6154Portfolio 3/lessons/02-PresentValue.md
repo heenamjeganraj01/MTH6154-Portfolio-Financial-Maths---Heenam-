@@ -722,7 +722,7 @@ $$
 P \approx £365.06
 $$
 
-**Conclusion: The monthly instalment is approximately **£365.06**, rounded to 2dp. This amount is paid every month for 36 months to repay the £12,000 loan, including interest.
+**Conclusion**: The monthly instalment is approximately **£365.06**, rounded to 2dp. This amount is paid every month for 36 months to repay the £12,000 loan, including interest.
 
 ###
 What happens if the interest rate increases? 
