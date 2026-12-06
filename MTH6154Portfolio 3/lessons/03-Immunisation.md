@@ -277,9 +277,9 @@ We want to check whether these bonds can protect the company against small inter
 
 ### Step 1: Draw the Cash-Flow Timeline
 
-
-         
+         £4,524.19
+         ↑ 
          |
 |--------|--------|-------|-------|--------|
-t=0      t=1      t=2     t=3     t=4      t=5
-
+t=0      t=1      t=2     |     t=4      t=5
+                            
