@@ -262,7 +262,7 @@ To summarise, **immunisation** reduces the risk of changing interest rates by ma
 By combining these three ideas, Redington immunisation helps companies keep enough assets to cover their liabilities when interest rates change slightly.
 
 
-## My own Worked Example: Funding a Music Festival
+## My Example: Funding an Artist
 
 An art festival gallery must pay **£10,000 in 3 years** to book a famous artist. The company wants to invest in bonds today so that small changes in interest rates do not prevent it from making this payment.
 
@@ -470,7 +470,7 @@ This shows us that assets have higher convexity than the liabilities, which help
 From the calculations above, we can conclude that the company almost satisfies the first two Redington immunisation conditions, as the present values and durations are very close but not exactly equal. The third condition is satisfied because asset convexity (13.00) is greater than liability convexity (9.00). Therefore, the company is close to achieving immunisation, but its assets are not fully protected against small interest rate changes. 
 
 
-# Worked Example from Exercise Sheet
+# Solved Exercises 
 
 # Exercise 2 - Present Value, Duration, Effective Duration and Convexity
 
