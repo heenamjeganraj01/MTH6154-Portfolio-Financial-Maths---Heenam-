@@ -539,7 +539,7 @@ An investment costs **£1,000** initially and pays **£500** at the end of **yea
          ↓
        £1,000
 
-During times t=1 and t=3, nothing withdrawn or given, hence no action on the timeline. 
+During times (in years) t=1 and t=3, nothing withdrawn or given, hence no action on the timeline. 
 
 ## Solution 
 
@@ -628,3 +628,103 @@ $$
 **Conclusion:** The investment has an annual IRR of approximately **7.30%**, rounded to two dp. This means the present value of its future payment equals the initial **£1,000** investment at this rate we solved.
 
 
+## Exercise 3: Monthly Loan Repayments 
+
+## Question
+
+You buy a car using a loan of £12,000, which must be repaid in 36 equal monthly instalments. The first payment is due in one month. The annual interest rate is 6%, compounded monthly. Calculate the monthly instalment.
+
+## Cash-Flow Timeline 
+
+                    ↓          ↓          ↓            ↓ 
+                    £P         £P         £P           £P
+                    |          |          |            |
+    -----|----------|----------|----------|------....------> Time
+         |          |          |          |            |            
+        t = 0       t = 1      t = 2      t = 3      t =  36      
+         |
+         ↑
+       £12,000
+
+Time = Months (36 months)
+P = Equal Monthly payments (£)
+
+** Diagram Explanation: In this diagram, the down arrows represent the 36 monthly repayments that are withdrawn. The upwards arrow represents the loan being taken out to pay for the car (money coming into your bank account). 
+
+## Solution 
+
+We need to find the fixed monthly payment \(P\) that repays the £12,000 loan, including interest.
+
+** Step 1: Calculate the monthly discount factor**
+
+The annual interest rate is 6%, compounded monthly. Therefore, the monthly interest rate is:
+
+$$
+i = \frac{0.06}{12} = 0.005 = 0.5\%
+$$
+
+The **discount factor** tells us how much £1 received in the future is worth today:
+
+$$
+\beta = \frac{1}{1+i} = \frac{1}{1.005}
+$$
+
+**Step 2: Calculate Present Value**
+
+Let \(P\) represent the equal monthly instalment.
+
+Since there are 36 payments, we discount each payment to find out their value today. Their total present value must equal the original loan:
+
+$$
+12,000 = P\beta + P\beta^2 + \cdots + P\beta^{36}
+$$
+
+Where each power, represents how many months into the future the payment is made.
+
+**Step 3: Apply the Geometric Series Formula**
+
+The repayments form a geometric series because each payment is discounted by the same factor \(\beta\).
+
+Using the geometric sum formula:
+
+$$
+\beta + \beta^2 + \cdots + \beta^{36}
+= \frac{\beta-\beta^{37}}{1-\beta}
+$$
+
+Therefore:
+
+$$
+12,000 = P\frac{\beta-\beta^{37}}{1-\beta}
+$$
+
+Substituting \(\beta = 1/1.005\) and simplifying:
+
+$$
+12,000 = P\frac{1-1.005^{-36}}{0.005}
+$$
+
+**Step 4: Rearranging the Equation to make P the subject**
+
+Rearrange the equation to make \(P\) the subject:
+
+$$
+P = \frac{12,000 \times 0.005}{1-1.005^{-36}}
+$$
+
+$$
+P = \frac{60}{1-1.005^{-36}}
+$$
+
+Therefore, the final answer is: 
+
+$$
+P \approx £365.06
+$$
+
+**Conclusion: The monthly instalment is approximately **£365.06**, rounded to 2dp. This amount is paid every month for 36 months to repay the £12,000 loan, including interest.
+
+###
+What happens if the interest rate increases? 
+
+If the interest rate increases, the monthly instalment will also increase because the value of borrowing becomes more expensive. 
