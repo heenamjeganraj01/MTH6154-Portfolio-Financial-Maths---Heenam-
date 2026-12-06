@@ -337,7 +337,7 @@ PV_1=4524e^{-0.05(1)}
 $$
 
 $$
-PV_1=\pounds4,303.36
+PV_1=\text{£}4,303.36
 $$
 
 **Bond B:**
@@ -347,7 +347,7 @@ PV_2=5525e^{-0.05(5)}
 $$
 
 $$
-PV_2=\pounds4,302.87
+PV_2=\text{£}4,302.87
 $$
 
 Adding both present values:
@@ -357,7 +357,7 @@ V_A=PV_1+PV_2
 $$
 
 $$
-V_A=\pounds8,606.24
+V_A=\text{£}8,606.24
 $$
 
 Comparing assets and liabilities:
@@ -367,7 +367,7 @@ V_A-V_L=8,606.24-8,607.08
 $$
 
 $$
-V_A-V_L=-\pounds0.84
+V_A-V_L=-\text{£}0.84
 $$
 
 Therefore, the calculations show the assets are worth **£0.84 less than the liabilities**.
