@@ -764,3 +764,9 @@ The investment has an **IRR of approximately 7.30% per year**, to two dp. This s
 
 
 
+
+## Spreadsheet
+
+[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
+does, which cells to change and what to look at.
+
