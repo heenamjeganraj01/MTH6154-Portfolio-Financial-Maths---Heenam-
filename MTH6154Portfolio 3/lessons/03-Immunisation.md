@@ -468,3 +468,9 @@ This shows us that assets have higher convexity than the liabilities, which help
 ### Conclusion 
 
 From the calculations above, we can conclude that the company almost satisfies the first two Redington immunisation conditions, as the present values and durations are very close but not exactly equal. The third condition is satisfied because asset convexity (13.00) is greater than liability convexity (9.00). Therefore, the company is close to achieving immunisation, but its assets are not fully protected against small interest rate changes. 
+
+# Exercise 2 - Present Value, Duration, Effective Duration and Convexity**
+
+
+
+
