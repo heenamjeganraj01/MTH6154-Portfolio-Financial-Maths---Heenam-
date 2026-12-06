@@ -469,8 +469,112 @@ This shows us that assets have higher convexity than the liabilities, which help
 
 From the calculations above, we can conclude that the company almost satisfies the first two Redington immunisation conditions, as the present values and durations are very close but not exactly equal. The third condition is satisfied because asset convexity (13.00) is greater than liability convexity (9.00). Therefore, the company is close to achieving immunisation, but its assets are not fully protected against small interest rate changes. 
 
-# Exercise 2 - Present Value, Duration, Effective Duration and Convexity**
 
+# Worked Example
 
+# Exercise 2 - Present Value, Duration, Effective Duration and Convexity
 
+Suppose the nominal interest rate is **4% per year, continuously compounded**.
+
+Calculate the 
+- **present value**
+- duration
+- effective duration
+- convexity**
+
+of the following cash-flow streams:
+
+**(a)** An investment that pays £1,000 at the end of Year 2 and £500 at the end of Year 3.
+
+**(b)** A liability that requires payments of £1,500 at the end of both Years 3 and 4.
+
+## (a) Investment paying £1,000 in Year 2 and £500 in Year 3
+
+### Step 1: Calculate Present Value
+
+The present value formula is:
+
+$$
+PV = \sum_{i=1}^{n} C_i e^{-rt_i}
+$$
+
+We then substitute the cash flows and interest rate:
+
+$$
+PV = 1000e^{-0.04(2)} + 500e^{-0.04(3)}
+$$
+
+$$
+PV = 1000e^{-0.08} + 500e^{-0.12}
+$$
+
+$$
+PV = 923.12 + 443.46
+$$
+
+$$
+PV \approx \text{£}1,370
+$$
+
+### Step 2: Calculate Duration
+
+$$
+\tau = \frac{\sum_{i=1}^{n} t_i C_i e^{-rt_i}}{PV}
+$$
+
+Substituting:
+
+$$
+\tau = \frac{2(1000e^{-0.08}) + 3(500e^{-0.12})}{PV}
+$$
+
+$$
+\tau = \frac{2(923.12) + 3(443.46)}{1366.58}
+$$
+
+$$
+\tau = \frac{3176.62}{1366.58}
+$$
+
+$$
+\tau \approx 2.32 \text{ years
+$$
+
+### Step 3: Calculate Effective Duration
+
+With continuous compounding, effective duration equals duration.
+
+$$
+\nu = \tau
+$$
+
+$$
+\nu \approx 2.32 \text{ years
+$$
+
+### Step 4: Calculate Convexity
+
+Convexity uses the squared payment times:
+
+$$
+c = \frac{\sum_{i=1}^{n} t_i^2 C_i e^{-rt_i}}{PV}
+$$
+
+We then substitute:
+
+$$
+c = \frac{2^2(1000e^{-0.08}) + 3^2(500e^{-0.12})}{PV}
+$$
+
+$$
+c = \frac{4(923.12) + 9(443.46)}{1366.58}
+$$
+
+$$
+c = \frac{7683.62}{1366.58}
+$$
+
+$$
+c \approx 5.62
+$$
 
