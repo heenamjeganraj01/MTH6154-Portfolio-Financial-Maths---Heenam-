@@ -578,3 +578,91 @@ $$
 {c \approx 5.62}
 $$
 
+**Final Answers (a):**
+- Present Value: **£1,370**
+- Duration: **2.32 years**
+- Effective Duration: **2.32 years**
+- Convexity: **5.62**
+
+## (b) Liability requiring £1,500 in Years 3 and 4
+
+### Step 1: Calculate Present Value
+
+Discount both future payments back to today:
+
+$$
+PV = 1500e^{-0.04(3)} + 1500e^{-0.04(4)}
+$$
+
+$$
+PV = 1500e^{-0.12} + 1500e^{-0.16}
+$$
+
+$$
+PV = 1330.38 + 1278.22
+$$
+
+$$
+{PV \approx \text{£}2,610}
+$$
+
+### Step 2: Calculate Duration
+
+Multiply each discounted payment by the year in which it occurs.
+
+$$
+\tau = \frac{3(1500e^{-0.12}) + 4(1500e^{-0.16})}{PV}
+$$
+
+We then substitute:
+
+$$
+\tau = \frac{3(1330.38) + 4(1278.22)}{2608.60}
+$$
+
+$$
+\tau = \frac{9104.02}{2608.60}
+$$
+
+$$
+{\tau \approx 3.49 \text{ years}}
+$$
+
+### Step 3: Calculate Effective Duration
+
+We set interest as continuously compounded:
+
+$$
+\nu = \tau
+$$
+
+$$
+{\nu \approx 3.49 \text{ years}}
+$$
+
+### Step 4: Calculate Convexity
+
+Square each payment time and multiply by its discounted cash flow.
+
+$$
+c = \frac{3^2(1500e^{-0.12}) + 4^2(1500e^{-0.16})}{PV}
+$$
+
+$$
+c = \frac{9(1330.38) + 16(1278.22)}{2608.60}
+$$
+
+$$
+c = \frac{32424.94}{2608.60}
+$$
+
+$$
+{c \approx 12.4}
+$$
+
+**Final Answers (b):**
+
+- Present Value: **£2,610**
+- Duration: **3.49 years**
+- Effective Duration: **3.49 years**
+- Convexity: **12.4**
