@@ -153,7 +153,8 @@ $$
 V(r_0+\varepsilon)\approx V(r_0)+V'(r_0)\varepsilon+\frac{1}{2}V''(r_0)\varepsilon^2
 $$
 
-In the formula, (\varepsilon) represents a small change in the interest rate, hence why (r_0+\varepsilon) is the new interest rate
+In the formula, $\varepsilon$ represents a small change in the interest rate, so $r_0+\varepsilon$ is the new interest rate.
+
 
 This has three parts:
 
