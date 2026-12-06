@@ -728,3 +728,9 @@ $$
 What happens if the interest rate increases? 
 
 If the interest rate increases, the monthly instalment will also increase because the value of borrowing becomes more expensive. 
+
+
+## Spreadsheet
+
+[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
+does, which cells to change and what to look at.
