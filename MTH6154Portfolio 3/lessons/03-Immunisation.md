@@ -313,7 +313,7 @@ V_L=10,000e^{-0.15}
 $$
 
 $$
-V_L=\pounds8,607.08
+V_L= \text{£}8,607.08
 $$
 
 The company needs **£8,607.08 today** to cover its future payment.
