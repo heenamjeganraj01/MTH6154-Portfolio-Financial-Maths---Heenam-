@@ -622,7 +622,7 @@ $$
 Therefore, the answer is: 
 
 $$
-{\text{IRR} \approx 7.30\%}
+\boxed{text{IRR} \approx 7.30\%}
 $$
 
 **Conclusion:** The investment has an annual IRR of approximately **7.30%**, rounded to two dp. This means the present value of its future payment equals the initial **£1,000** investment at this rate we solved.
