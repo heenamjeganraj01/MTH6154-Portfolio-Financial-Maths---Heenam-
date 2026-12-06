@@ -478,9 +478,9 @@ Suppose the nominal interest rate is **4% per year, continuously compounded**.
 
 Calculate the 
 - **present value**
-- duration
-- effective duration
-- convexity**
+- **duration**
+- **effective duration**
+- **convexity**
 
 of the following cash-flow streams:
 
@@ -513,7 +513,7 @@ PV = 923.12 + 443.46
 $$
 
 $$
-PV \approx \text{£}1,370
+{PV \approx \text{£}1,370}
 $$
 
 ### Step 2: Calculate Duration
@@ -537,7 +537,7 @@ $$
 $$
 
 $$
-\tau \approx 2.32 \text{ years
+{\tau \approx 2.32 \text{ years}
 $$
 
 ### Step 3: Calculate Effective Duration
