@@ -537,7 +537,7 @@ $$
 $$
 
 $$
-{\tau \approx 2.32 \text{ years}
+{\tau \approx 2.32 \text{ years}}
 $$
 
 ### Step 3: Calculate Effective Duration
@@ -549,7 +549,7 @@ $$
 $$
 
 $$
-\nu \approx 2.32 \text{ years
+{\nu \approx 2.32 \text{ years}}
 $$
 
 ### Step 4: Calculate Convexity
@@ -575,6 +575,6 @@ c = \frac{7683.62}{1366.58}
 $$
 
 $$
-c \approx 5.62
+{c \approx 5.62}
 $$
 
