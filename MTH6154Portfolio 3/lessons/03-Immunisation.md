@@ -261,3 +261,25 @@ To summarise, **immunisation** reduces the risk of changing interest rates by ma
 
 By combining these three ideas, Redington immunisation helps companies keep enough assets to cover their liabilities when interest rates change slightly.
 
+
+## Worked Example: Funding a Music Festival
+
+An art festival gallery must pay **£10,000 in 3 years** to book a famous artist. The company wants to invest in bonds today so that small changes in interest rates do not prevent it from making this payment.
+
+The continuously compounded interest rate is **5% per year**.
+
+The company invests in two zero-coupon bonds:
+
+- **Bond A:** Pays approximately £4,524.19 in Year 1.
+- **Bond B:** Pays approximately £5,525.85 in Year 5.
+
+We want to check whether these bonds can protect the company against small interest rate changes using **Redington immunisation**.
+
+### Step 1: Draw the Cash-Flow Timeline
+
+
+         
+         |
+|--------|--------|-------|-------|--------|
+t=0      t=1      t=2     t=3     t=4      t=5
+
