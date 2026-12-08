@@ -194,7 +194,7 @@ A bond paying £10,000 only in year 3 would not work perfectly because the compa
 
 ### Immunisation with Annual Compounding
 
-Up until now, we have assumed interest is compounded continuously. However, this might not always be the case. If interest is compounded **annually**, the formula can change:
+Up until now, we have looked at examples where we assumed interest is compounded continuously. However, this might not always be the case. If interest is compounded **annually**, the formula can change:
 
 #### Present Value
 
