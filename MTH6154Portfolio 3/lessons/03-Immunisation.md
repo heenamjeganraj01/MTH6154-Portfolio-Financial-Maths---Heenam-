@@ -68,7 +68,10 @@ $$
 \nu=\tau
 $$
 
-**Important Fact:** With continuous compounding, duration stays the same even if the interest rate changes, as long as the payments stay the same. 
+**Important Fact:** Duration can change as the preset-value weights change. However, a conditions that always remains is: $$
+\nu = \tau
+$$
+
 
 #### Convexity
 
@@ -329,7 +332,7 @@ $$
 V_A(r_0)=V_L(r_0)
 $$
 
-Here, $V_A$ is the present value of assets, $V_L$ is the present value of liabilities, and $r_0$ is the initial interest rate.
+Above we declare: $V_A$ is the present value of assets, $V_L$ is the present value of liabilities, and $r_0$ is the initial interest rate.
 
 We calculate the present value of each bond.
 
@@ -353,7 +356,7 @@ $$
 PV_2=\text{£}4,302.87
 $$
 
-Adding both present values:
+We add both present values:
 
 $$
 V_A=PV_1+PV_2
@@ -363,7 +366,7 @@ $$
 V_A=\text{£}8,606.24
 $$
 
-Comparing assets and liabilities:
+We compare the assets and liabilities:
 
 $$
 V_A-V_L=8,606.24-8,607.08
@@ -381,7 +384,7 @@ $$
 V_A(r_0)=V_L(r_0)
 $$
 
-As it is **£0.84** less, the first condition is met. 
+As it is **£0.84** less, the first condition is almost met. 
 
 ### Step 4: Check the Second Redington Condition
 
@@ -574,7 +577,7 @@ c = \frac{4(923.12) + 9(443.46)}{1366.58}
 $$
 
 $$
-c = \frac{7683.62}{1366.58}
+c = \frac{7683.64}{1366.58}
 $$
 
 $$
