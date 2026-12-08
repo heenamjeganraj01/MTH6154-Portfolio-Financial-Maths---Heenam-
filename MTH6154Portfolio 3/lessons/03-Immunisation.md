@@ -1,4 +1,4 @@
-# Week 3: Immunisation of Assets and Liabilities
+# 3: Immunisation of Assets and Liabilities
 
 ## Summary
 
