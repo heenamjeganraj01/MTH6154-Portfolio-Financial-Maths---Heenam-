@@ -68,9 +68,7 @@ $$
 \nu=\tau
 $$
 
-**Important Fact:** Duration can change as the preset-value weights change. However, a conditions that always remains is: $$
-\nu = \tau
-$$
+**Important Fact:** Duration can change as the preset-value weights change. However, a conditions that always remains is: $$\nu = \tau$$
 
 
 #### Convexity
