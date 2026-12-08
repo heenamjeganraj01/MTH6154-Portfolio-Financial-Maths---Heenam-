@@ -11,8 +11,8 @@ Some important definitions:
 - **Maturity (T):** The time when the bond expires.
 - **Coupons (C):** The regular interest payment to the investor.
 - **Coupon rate (c):** The annual interest rate applied to the stated value of the bond.
-- **Redemption payment (RP):** The amount repaid at maturity, may differ from the face value.
-- **Zero-coupon bond:** A bond that pays no coupons, only a payment at maturity date.
+- **Redemption payment (RP):** The amount repaid at maturity
+- **Zero-coupon bond:** A bond that pays no coupons; only a payment at maturity date.
 
 If a bond pays $m$ coupons a year, then the formula is:
 
