@@ -824,6 +824,103 @@ $$
 {Q\approx11.6\text{ million}}
 $$
 
+### Part 2.: Check Redington Immunity using Convexity 
+
+#### Step 5: We calculate the convexity of assets 
+
+As per the third Redington Immunisation condition, we need the formula: 
+
+$$
+c_A\geq c_L
+$$
+
+As defined in the question, we are using continuous compounding interest. Therefore, the formula becomes: 
+
+$$
+c=\frac{\sum t_i^2C_i\beta^{t_i}}{V}
+$$
+
+We then calculate it for the assets: 
+
+$$
+c_A=\frac{0^2Q+25^2P\beta^{25}}{V_A}
+$$
+
+$$
+c_A=\frac{625P\beta^{25}}{23.93}
+$$
+
+Again, we must use unrounded values to get a more accurate answer: 
+
+$$
+c_A\approx\frac{625(12.37)}{23.93}
+$$
+
+$$
+\boxed{c_A\approx323.12}
+$$
+
+#### Step 6: We then calculate the Convexity for Liabilities 
+
+$$
+c_L=\frac{10^2(20\beta^{10})+15^2(40\beta^{15})}{V_L}
+$$
+
+We then substitute: 
+
+$$
+c_L=\frac{100(9.93)+225(14.00)}{23.93}
+$$
+
+We use unrounded values to ensure accuracy: 
+
+$$
+{c_L\approx173.12}
+$$
+
+#### Step 7: Make a comparison 
+
+As Redington Immunisation requires:
+
+$$
+c_A\geq c_L
+$$
+
+From the following calculations for the assets and liabilities, we can compare our findings: 
+
+$$
+323.12>173.12
+$$
+
+On the other hand we have:
+
+$$
+\frac{c_A}{c_L}\approx1.87>1
+$$
+
+This suggests that the third **Redington** condition is met, meaning that Redington Immunisation is achieved. 
+
+### Part 3: What if the Fund Used 5-Year Bonds Instead? 
+
+If the pension fund used 5-year zero-coupon bonds instead of 25-year bonds, the following would happen: 
+
+- The bank deposit would have a duration of **0** years.
+- The bonds would have a duration of **5** years.
+- The liabilities would have a duration of approximately **12.9** years
+
+This means that the asset duration and liability duration are not matching (equal). As **5** is less than **12.9** years. 
+
+Therefore, this means that **first-order immunisation** would not be met, because the durations are different and not equal. 
+
+### Conclusion 
+
+Therefore, from the worked-steps above, the pension fund achieves **Redington Immunisation** using the 25-year old zero-coupon bonds and bank deposits because the present values and durations match, and asset convexity > liability convexity. 
+
+However, if we replace the 25 year-old bonds with 5 year-old bonds it would make the duration matching of the liability and asset impossible. This means **first-order immunisation** cannot be fulfilled. 
+
+
+
+
 
 To conclude, first-order immunisation is achieved using **£71.2 million in future bond payments** and **£11.6** million in the bank. 
 
