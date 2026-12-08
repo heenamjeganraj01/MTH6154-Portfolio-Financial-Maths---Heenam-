@@ -806,7 +806,7 @@ $$
 We get:
 
 $$
-{P\approx71.2\text{ million}}
+{P\approx71.1\text{ million}}
 $$
 
 
@@ -821,7 +821,7 @@ Q=23.93-71.19e^{-1.75}
 $$
 
 $$
-{Q\approx11.6\text{ million}}
+{Q\approx11.5\text{ million}}
 $$
 
 ### Part 2.: Check Redington Immunity using Convexity 
@@ -857,7 +857,7 @@ c_A\approx\frac{625(12.37)}{23.93}
 $$
 
 $$
-\boxed{c_A\approx323.12}
+{c_A\approx323.12}
 $$
 
 #### Step 6: We then calculate the Convexity for Liabilities 
@@ -906,9 +906,9 @@ If the pension fund used 5-year zero-coupon bonds instead of 25-year bonds, the 
 
 - The bank deposit would have a duration of **0** years.
 - The bonds would have a duration of **5** years.
-- The liabilities would have a duration of approximately **12.9** years
+- The liabilities would have a duration of approximately **≥10** years
 
-This means that the asset duration and liability duration are not matching (equal). As **5** is less than **12.9** years. 
+This means that the asset duration and liability duration are not matching (equal). As **5** is less than **≥10** years. 
 
 Therefore, this means that **first-order immunisation** would not be met, because the durations are different and not equal. 
 
