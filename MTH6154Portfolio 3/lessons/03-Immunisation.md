@@ -68,7 +68,7 @@ $$
 \nu=\tau
 $$
 
-**Important Fact:** Duration can change as the preset-value weights change. However, a conditions that always remains is: $$\nu = \tau$$
+**Important Fact:** Duration can change as the interest rates change so some future payments can become worth more or less compared to other payments today. However, a condition that always remains is: $$\nu = \tau$$
 
 
 #### Convexity
