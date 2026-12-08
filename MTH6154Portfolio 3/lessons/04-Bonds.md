@@ -139,10 +139,56 @@ Where:
 
 The **spot rate curve** is used to tell us how the spot rates change with maturity. 
 
+### Discount Factors and Spot Rates 
+
+**Definition**: A discount factor tells us how much a future payment is worth today. 
+
+We can use the **spot rate** to calculate: 
+
+$$
+D(T)=\frac{1}{(1+s_T)^T}
+$$
+
+We can then rearrange to find the **spot rate**:
+
+$$
+s_T=D(T)^{-1/T}-1
+$$
+
+Where:
+- $D(T)$ = discount factor for maturity T.
+- $s_T$ = effective annual spot rate.
+- $T$ = time until payment in years.
+
+For a *zero-coupon** that pays for example: £1 at maturity, its price today equals the **discount factor D(T)**. Therefore, zero-coupon prices can be used to calculate the spot rate. 
+
+For a bond that has payments at different times, we can calculate it using: 
+
+$$
+PV=\sum_{i=1}^{n}\frac{C_i}{(1+s_{t_i})^{t_i}}+\frac{RP}{(1+s_T)^T}
+$$
+
+where, each payments is discounted using the spot rate for its own maturity. 
 
 
+### Continuously Compounded Spot Rates
+
+If $s_T^c$ is the continuously compounded spot rate, we can use the following formula to calculate the equivalent spot rate when interest is compounded continuously rather than annually:
+
+$$
+e^{s_T^cT}=(1+s_T)^T
+$$
+
+Therefore:
+
+$$
+s_T^c=\ln(1+s_T)
+$$
 
 
+### Forward Rates 
+
+**Defintion:** 
 
 
 
