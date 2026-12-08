@@ -677,29 +677,29 @@ A pension fund must pay **£20 million in 10 years** and **£40 million in 15 ye
 
 Its assets consist of a **25-year zero-coupon bond** paying £P million and **£Q million held in the bank**. The interest rate is **7% per year, continuously compounded**.
 
-**(a)** Find the values of P and Q needed to achieve first-order immunisation by matching present values and durations.
+**1.** Find the values of P and Q needed to achieve first-order immunisation by matching present values and durations.
 
-**(b)** Check whether these values also achieve Redington immunisation by comparing convexities.
+**2.** Check whether these values also achieve Redington immunisation by comparing convexities.
 
-**(c)** Explain why first-order immunisation would not be possible if the fund used 5-year zero-coupon bonds instead.
+**3.** Explain why first-order immunisation would not be possible if the fund used 5-year zero-coupon bonds instead.
 
-### Part (a): Find P and Q for First-Order Immunisation
+### Part 1. : Find P and Q for First-Order Immunisation
 
 #### Step 1: Calculate the Present Value of Liabilities
 
-With continuous compounding interest rate, the discount factor is:
+With continuous compounding interest rate (as given in the question), the discount factor is:
 
 $$
 \beta=e^{-0.07}
 $$
 
-The present value of liabilities is:
+Therefore, present value of liabilities is given by:
 
 $$
 V_L=20\beta^{10}+40\beta^{15}
 $$
 
-Substituting:
+We then substitute:
 
 $$
 V_L=20e^{-0.07(10)}+40e^{-0.07(15)}
@@ -713,10 +713,11 @@ $$
 {V_L\approx23.9\text{ million}}
 $$
 
-This is the amount the pension fund needs today to cover its future payments.
+This is the amount the pension fund needs in today's time to cover its future payments.
 
 #### Step 2: Calculate the Duration of Liabilities
 
+As covered in our lecture notes, the **duration** is given by the formula:
 
 $$
 \tau_L=\frac{10(20\beta^{10})+15(40\beta^{15})}{V_L}
@@ -736,6 +737,95 @@ $$
 {\tau_L\approx12.9\text{ years}}
 $$
 
+#### Step 3: Check the First Redington Condition – Matching Present Values
+
+The first **Redington condition** requires:
+
+$$
+V_A=V_L
+$$
+
+As given in the question, the assets consist of money held in the bank (Q) and a bond paying P in 25 years.
+
+Therefore:
+
+$$
+V_A=Q+P\beta^{25}
+$$
+
+We then match the present values:
+
+$$
+Q+P\beta^{25}=23.93
+$$
+
+#### Step 4: Check the Second Redington Condition - Match the Durations
+
+The second **Redington condition** requires:
+
+$$
+\tau_A=\tau_L
+$$
+
+The bank deposit has duration 0, while the bond has duration 25 years.
+
+Therefore:
+
+$$
+\tau_A=\frac{0(Q)+25P\beta^{25}}{V_A}
+$$
+
+Since the present values and durations must match:
+
+$$
+\frac{25P\beta^{25}}{23.93}=12.92
+$$
+
+We then rearrange:
+
+$$
+25P\beta^{25}=12.92(23.93)
+$$
+
+It is important to use unrounded values when calculating to get an accurate answer:
+
+$$
+25P\beta^{25}\approx309.28
+$$
+
+$$
+P=\frac{309.28}{25\beta^{25}}
+$$
+
+As:
+
+$$
+\beta^{25}=e^{-1.75}
+$$
+
+We get:
+
+$$
+{P\approx71.2\text{ million}}
+$$
+
+
+We can now calculate Q using the first Redington condition: 
+
+$$
+Q=V_L-P\beta^{25}
+$$
+
+$$
+Q=23.93-71.19e^{-1.75}
+$$
+
+$$
+{Q\approx11.6\text{ million}}
+$$
+
+
+To conclude, first-order immunisation is achieved using **£71.2 million in future bond payments** and **£11.6** million in the bank. 
 
 
 ## Spreadsheet
