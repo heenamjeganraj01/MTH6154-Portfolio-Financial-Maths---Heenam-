@@ -51,9 +51,42 @@ Where:
 - $RP$ = Redemption payment at maturity T
 - $n$ = number of coupon payments.
 
+**Remark: When interest rates rise, the **Present Value** of **Fixed Future Payments** (payments the bondholder receives later) falls, so the bond price decreases.** 
 
-  
-- 
+## Arbitrage and the Law of One Price 
+
+**Definition:** **Arbitrage** means making a guaranteed profit without taking financial risk or needing to invest money overall. 
+
+**Example:** If two investments produce identical future payments but have different prices, an investor would prefer to buy the cheaper investment and sell the more expensive one. 
+
+### Conditions for Arbitrage 
+
+There are conditions for an Arbitrage Opportunity:
+- No positive initial cost.
+- No possibility of negative future payoff.
+- A positive payoff in at least one possible outcome.
+
+These conditions can be written as using the following formula: 
+
+$$
+P(0)\leq 0
+$$
+
+$$
+P(T)\geq 0
+$$
+
+**Condition:** Either P(0) strictly negative or P(T) strictly positive in at least one possible outcome. 
+
+Where: 
+- P(0) = initial cost of the portfolio (a collection of investments owned by a person or company)
+- P(T) = portfolio value at future time $T$
+
+
+
+
+
+
 
 
 
