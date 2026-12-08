@@ -277,13 +277,16 @@ We want to check whether these bonds can protect the company against small inter
 
 ### Step 1: Draw the Cash-Flow Timeline
 
-         £4,524                         £5,525
-         ↑                                 ↑
-         |                                 |
+
+
+                         
+                          
 |--------|--------|-------|-------|--------|
-t=0      t=1      t=2     |     t=4      t=5
+t=0      t=1      |       |     t=4      t=5
                           ↓
                           £10,000
+                          t=3
+                  
 
 
 Positive cash flows represent money received from the bonds, and negative cash flows represent payment owed to the artist. 
