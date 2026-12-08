@@ -281,15 +281,15 @@ We want to check whether these bonds can protect the company against small inter
 
                          
                           
-|--------|--------|-------|-------|--------|
+|--------|--------|-------|-------|--------|--->
 t=0      t=1      |       |     t=4      t=5
-                          ↓
-                          £10,000
+                  ↑       ↓                ↑ 
+                  £4,524  £10,000          £5,525
                           t=3
                   
 
 
-Positive cash flows represent money received from the bonds, and negative cash flows represent payment owed to the artist. 
+Positive cash flows represent money received from the bonds (indicated by the upwards arrow at t=1 and t=5), and negative cash flows represent payment owed to the artist (indicated by the downwards arrow at t=3). 
 
 ### Step 2: Calculate the Present Value of the Liability
 
