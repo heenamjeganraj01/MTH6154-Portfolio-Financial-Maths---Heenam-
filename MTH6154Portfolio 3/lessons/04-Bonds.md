@@ -76,11 +76,75 @@ $$
 P(T)\geq 0
 $$
 
-**Condition:** Either P(0) strictly negative or P(T) strictly positive in at least one possible outcome. 
+**Condition:** Either P(0) has to be strictly negative or P(T) strictly positive in at least one possible outcome. 
 
 Where: 
 - P(0) = initial cost of the portfolio (a collection of investments owned by a person or company)
 - P(T) = portfolio value at future time $T$
+
+### Law of one Price 
+
+**Definition**: The **Law of One Price** says that two investments that produce identical future cash flows must have the same Price, $P$. 
+
+$$
+P_A=P_B
+$$
+
+Here, P_A and P_B are the prices of the two investments.
+
+### Replicating Portfolios
+
+**Definition:** A replicating portfolio is a combination of investments that produces the same future payments as another investment.
+
+If both, Investment A and Investment B, have identical cash flows, they must have the same price. Otherwise, investors would buy the cheaper option and sell the more expensive one. 
+
+This is the reason why a bond's price equals the PV of its future payments. 
+
+### Bond Yield 
+
+**Definition:** The bond yield is the annual effective rate, $r$, that makes the PV of the bond's payments equal to its price in the market. It is given by the formula: 
+
+$$
+P_B=\sum_{i=1}^{n}\frac{C_i}{(1+r)^{t_i}}+\frac{RP}{(1+r)^T}
+$$
+
+Where:
+- $P_B$ = market price of the bond.
+- £C_i£ = coupon paid at time t_i.
+- $r$ = bond yield, the variable which we solve for.
+- $RP$ = redemption payment at maturity T (money the bondholder receives when the bond reaches its maturity rate)
+
+The yield of a bond is also the bond's **internal rate of return (IRR)**, assuming all the payments are made successfully. 
+
+### Spot Rates
+
+A **spot rate** is the effective annual interest rate for an investment starting today and ending at a specific maturity. 
+
+For example, if $r_T$ is the nominal annual interest rate compounded $T$ times per year, the equivalent annual spot rate $s_T$ is:
+
+$$
+s_T=\left(1+\frac{r_T}{T}\right)^T-1
+$$
+
+or: 
+
+$$
+1+s_T=\left(1+\frac{r_T}{T}\right)^T
+$$
+
+Where:
+- $s_T$ = effective annual spot rate for maturity T.
+- $r_T$ = nominal annual interest rate (usually already given to us).
+- T = maturity in years and number of compounding periods per year for this investment
+
+The **spot rate curve** is used to tell us how the spot rates change with maturity. 
+
+
+
+
+
+
+
 
 
 
