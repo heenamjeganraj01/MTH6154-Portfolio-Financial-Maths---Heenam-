@@ -2,7 +2,7 @@
 
 ## Summary
 
-### 2.1 Measuring the Effect of Changing Interest Rates
+### 2 Measuring the Effect of Changing Interest Rates
 
 **Immunisation** is a method used to reduce financial risk when interest rates change. 
 For example, a company may receive money from investing, like **assets**. However, they also owe money in the future, which are **liabilities**. In order for the company to suffer no loss, we need to aim to ensure that its assets can still cover these payments if interest rates change. 
@@ -91,7 +91,7 @@ This is a weighted average of the squared payment times.
 
 If two investments have the same present value and duration, the one with higher convexity generally loses less value when interest rates rise and gains more when they fall (only conditional on small changes).
 
-### 2.2 Redington Immunisation
+### Redington Immunisation
 
 **Redington immunisation** helps protect a company's assets against its future liabilities when interest rates change slightly.
 
@@ -173,7 +173,7 @@ $$
 
 Since $\varepsilon^2$ is always greater than or equal to zero, having $c_A\geq c_L$ helps ensure assets can still cover the liability cost after interest rate fluctuation. 
 
-### 2.3 Immunisation applied to real-world scenario
+### Immunisation applied to real-world scenario
 
 In the real world, a company can combine different investments, such as **zero-coupon bonds**, to cover its future liabilities.
 
@@ -192,7 +192,7 @@ A bond paying £10,000 only in year 3 would not work perfectly because the compa
 
 **Important Note:** This means matching duration alone does not guarantee that assets will cover liabilities at every payment date.
 
-### 2.4 Immunisation with Annual Compounding
+### Immunisation with Annual Compounding
 
 Up until now, we have assumed interest is compounded continuously. However, this might not always be the case. If interest is compounded **annually**, the formula can change:
 
