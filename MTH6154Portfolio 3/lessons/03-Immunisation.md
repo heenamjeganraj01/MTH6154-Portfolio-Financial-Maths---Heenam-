@@ -1,8 +1,8 @@
-# 3: Immunisation of Assets and Liabilities
+# 3. Immunisation of Assets and Liabilities
 
 ## Summary
 
-### 2 Measuring the Effect of Changing Interest Rates
+### Measuring the Effect of Changing Interest Rates
 
 **Immunisation** is a method used to reduce financial risk when interest rates change. 
 For example, a company may receive money from investing, like **assets**. However, they also owe money in the future, which are **liabilities**. In order for the company to suffer no loss, we need to aim to ensure that its assets can still cover these payments if interest rates change. 
