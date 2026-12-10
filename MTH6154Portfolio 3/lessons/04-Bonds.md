@@ -510,3 +510,206 @@ Suppose the no-arbitrage price of **£1,000** zero-coupon bonds each with maturi
 - 3-year bond price = £785
 - Number of bonds = 1,000
 
+
+For **zero-coupon** bonds, they pay no interest and the investor receives face value at maturity. 
+
+For **spot-rate**, they are the annual interest rates for an investment starting today and ending at a specific time in the future. 
+
+### Step 2 - Calculate the zero-coupon bond prices 
+
+We divide the total bond prices by **1,000** to find the price of one bond paying **£1** at maturity:
+
+For Year 1:
+
+$$
+V_1 = \frac{931}{1000} = \boxed{0.931}
+$$
+
+For Year 3:
+
+$$
+V_3 = \frac{785}{1000} = \boxed{0.785}
+$$
+
+Here, $\(V_1\)$ and $\(V_3\)$ represent the **discount factors for Years 1 and 3.**
+
+### Step 3: Calculate the 1-year spot rate (denoted as: $\(s_1\)$):
+
+The zero-coupon pricing formula is: 
+
+The zero-coupon bond pricing formula is (already covered in summary notes):
+
+$$
+V_n = \frac{1}{(1+s_n)^n}
+$$
+
+Where:
+
+- $\(V_n\)$ = present value of £1 received in \(n\) years
+- $\(s_n\)$ = annual spot rate for \(n\) years
+- $\(n\)$ = number of years until maturity
+
+We calculate it for Year 1 ($\(s_1\)$):
+
+$$
+V_1 = \frac{1}{1+s_1}
+$$
+
+We then substitute \(V_1 = 0.931\):
+
+$$
+0.931 = \frac{1}{1+s_1}
+$$
+
+We then rearrange to make \(s_1\) the subject:
+
+$$
+1+s_1 = \frac{1}{0.931}
+$$
+
+We then subtract 1:
+
+$$
+s_1 = \frac{1}{0.931}-1
+$$
+
+To get an answer of approximately: 
+
+$$
+s_1 \approx 0.0741
+$$
+
+### Step 4: We calculate the 3-year spot rate (denoted as: $\(s_3\))$:
+
+We do the same, but for year 3 instead i.e use the same formula and variables to carry out the calculation: 
+
+$$
+V_3 = \frac{1}{(1+s_3)^3}
+$$
+
+We then substitute \(V_3 = 0.785\):
+
+$$
+0.785 = \frac{1}{(1+s_3)^3}
+$$
+
+We then rearrange:
+
+$$
+(1+s_3)^3 = \frac{1}{0.785}
+$$
+
+We then take the cube root of both sides:
+
+$$
+1+s_3 = \left(\frac{1}{0.785}\right)^{1/3}
+$$
+
+We then subtract 1:
+
+$$
+s_3 = \frac{1}{0.785^{1/3}}-1
+$$
+
+$$
+s_3 \approx 0.0841
+$$
+
+### Final answer part 1. 
+
+$$
+s_1 = 7.4\%, \qquad s_3 = 8.4\%
+$$
+
+
+### Part 2.: Calculate the 2-Year Forward Rate 
+
+### Step 1: Identify key information from the question 
+
+The forward rate (denoted as $\(f_{1,3}\)$) is the annual interest rate fixed today for the investment that: 
+
+- Starts in Year 1
+- Ends in Year 3
+- Last £\(3-1=2\)£ years.
+
+This has been gathered from the information provided in the question. We are tailoring our knowledge about forward rates to our question. 
+
+### Step 2: Write down the forward rate formula
+
+The forward rate formula using discount factors is:
+
+$$
+(1+f_{n_1,n_2})^{n_2-n_1}
+=
+\frac{V_{n_1}}{V_{n_2}}
+$$
+
+Where:
+
+- $\(f_{n_1,n_2}\)$ = annual forward interest rate
+- $\(n_1\)$ = year the investment starts (t=1)
+- $\(n_2\)$ = year the investment ends (t=3)
+- $\(V_{n_1}\)$ = discount factor at the start
+- $\(V_{n_2}\)$ = discount factor at the end
+
+We substitute the values from our question: 
+
+$$
+(1+f_{1,3})^{3-1} = \frac{V_1}{V_3}
+$$
+
+We then simplify:
+
+$$
+(1+f_{1,3})^2 = \frac{V_1}{V_3}
+$$
+
+### Step 3: Substitute the discount factors
+
+From the calculations done in **Part 1** we have: 
+
+$$
+V_1 = 0.931, \qquad V_3 = 0.785
+$$
+
+Therefore, we can use those values to substitute into the equation for the forward rate:
+
+$$
+(1+f_{1,3})^2 = \frac{0.931}{0.785}
+$$
+
+To get:
+
+$$
+(1+f_{1,3})^2 \approx 1.186
+$$
+
+### Step 4: Find the forward rate
+
+We then rearrange the equation to find the forward rate:
+
+We take the square root of both sides:
+
+$$
+1+f_{1,3} = \sqrt{1.186}
+$$
+
+We then subtract 1:
+
+$$
+f_{1,3} = \sqrt{1.186}-1
+$$
+
+**To get an answer of:** 
+
+$$
+f_{1,3} \approx 0.089
+$$
+
+### Final Answer Part 2: 
+
+$$
+{f_{1,3} = 8.9\%
+$$
+
+This means an annual forward interest rate of approximately 8.9%, rounded to 1dp, can be fixed today for a 2-year old investment starting in Year 1 and ending in Year 3.
