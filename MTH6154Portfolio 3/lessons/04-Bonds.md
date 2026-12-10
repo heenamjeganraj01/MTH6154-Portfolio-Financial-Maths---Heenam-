@@ -241,13 +241,43 @@ Where, $D(n_1)$ and $D(n_2)$ are the discount factors for when the investment st
 
 For example, someone could agree today on the interest rate for a loan starting in 2 years and ending in 6 years. 
 
-Then, we can denote the agreed rate as: f_{2,6}. 
+Then, we can denote the agreed rate as: $f_{2,6}$. 
 
 **Remark:** FRAs are helpful to borrowers and investors as they help reduce uncertainty about future interest rates. 
 
+### Spot rates and Forward Rates
+
+A spot rate gives one interest rate for the whole investment period, however forward rates give the interest rates for the individual periods. 
+
+A long-term spot rate combines the forward rates for shorter individual periods within in. 
+
+For one-year consecutive periods, we get:
+
+$$
+(1+s_n)^n=\prod_{i=1}^{n}(1+f_{i-1,i})
+$$
+
+Where:
+- $s_n$ = spot rate for n years.
+- $f_{i-1,i}$ = forward rate between years i-1 and i.
+- $n$ = total investment period in years.
 
 
+This formula shows that investing for several years at one spot rate gives the same final amount as investing year-by-year using forward rates fixed today. 
 
+For example, investing for three years must give the same return as investing for one year, and then reinvesting for years 2 and 3. 
+
+$$
+(1+s_3)^3=(1+s_1)(1+f_{1,2})(1+f_{2,3})
+$$
+
+The forward rate from today equals the spot rate for the same maturity: 
+
+$$
+f_{0,n}=s_n
+$$
+
+**Remark**: Spot rates describe investments starting today, while forward rates describe the interest rates fixed today for investments happening in the future. 
 
 
 
