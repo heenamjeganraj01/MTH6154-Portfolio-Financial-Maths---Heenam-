@@ -630,7 +630,7 @@ The forward rate (denoted as $\(f_{1,3}\)$) is the annual interest rate fixed to
 
 - Starts in Year 1
 - Ends in Year 3
-- Last £\(3-1=2\)£ years.
+- Last $\(3-1=2\)$ years.
 
 This has been gathered from the information provided in the question. We are tailoring our knowledge about forward rates to our question. 
 
@@ -639,10 +639,10 @@ This has been gathered from the information provided in the question. We are tai
 The forward rate formula using discount factors is:
 
 $$
-(1+f_{n_1,n_2})^{n_2-n_1}
-=
-\frac{V_{n_1}}{V_{n_2}}
+(1+f_{n_1,n_2})^{n_2-n_1} = \frac{V_{n_1}}{V_{n_2}}
 $$
+
+
 
 Where:
 
