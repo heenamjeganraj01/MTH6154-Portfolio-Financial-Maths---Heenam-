@@ -476,7 +476,7 @@ From the calculations above, we can conclude that the company almost satisfies t
 
 # Solved Exercises 
 
-# Exercise 2 - Present Value, Duration, Effective Duration and Convexity
+## Exercise 2 - Present Value, Duration, Effective Duration and Convexity
 
 Suppose the nominal interest rate is **4% per year, continuously compounded**.
 
