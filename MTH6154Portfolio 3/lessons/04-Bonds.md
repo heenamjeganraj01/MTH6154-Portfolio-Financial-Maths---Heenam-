@@ -522,13 +522,13 @@ We divide the total bond prices by **1,000** to find the price of one bond payin
 For Year 1:
 
 $$
-V_1 = \frac{931}{1000} = \boxed{0.931}
+V_1 = \frac{931}{1000} = 0.931
 $$
 
 For Year 3:
 
 $$
-V_3 = \frac{785}{1000} = \boxed{0.785}
+V_3 = \frac{785}{1000} = 0.785
 $$
 
 Here, $\(V_1\)$ and $\(V_3\)$ represent the **discount factors for Years 1 and 3.**
