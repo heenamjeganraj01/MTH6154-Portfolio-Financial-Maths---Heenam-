@@ -500,7 +500,7 @@ Therefore, the bond pays **£6,000** every 6 months, with the final-payment incl
 Suppose the no-arbitrage price of **£1,000** zero-coupon bonds each with maturity **1 year is £931**, and the price of **1,000 zero-coupon bonds** each with maturity **3 years is £785**. Calculate:
 
 1. The spot rates $\(s_1\)$ and $\(s_3\)$.
-2. The 2-year forward rate $(\f_{1,3}\)$.
+2. The 2-year forward rate $\(f_{1,3}\)$.
 
 ### Part 1.: Calculate the spot rates 
 
