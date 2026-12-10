@@ -488,10 +488,16 @@ For a clearer visual explanation of the cash-flow stream, we can draw a cash-flo
 The cash-flow stream at times: \(T = 0.5, 1.0, 1.5, 2.0, 2.5, 3.0\) is:
 
 $$
-\boxed{(£6,000,\ £6,000,\ £6,000,\ £6,000,\ £6,000,\ £206,000)}
+(£6,000,\ £6,000,\ £6,000,\ £6,000,\ £6,000,\ £206,000)
 $$
 
 Therefore, the bond pays **£6,000** every 6 months, with the final-payment including the **£200,000** which is the face value. 
 
+## Exercise 6 - Spots Rates and Forward Rates
 
+### Question: 
 
+Suppose the no-arbitrage price of **£1,000** zero-coupon bonds each with maturity **1 year is £931**, and the price of **1,000 zero-coupon bonds** each with maturity **3 years is £785**. Calculate:
+
+1. The spot rates \(s_1\) and \(s_3\).
+2. The 2-year forward rate \(f_{1,3}\).
