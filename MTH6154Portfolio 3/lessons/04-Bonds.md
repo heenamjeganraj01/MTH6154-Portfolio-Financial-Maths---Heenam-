@@ -188,7 +188,63 @@ $$
 
 ### Forward Rates 
 
-**Defintion:** 
+**Definition:** A **forward rate** is an interest rate agreed for today for borrowing or investing money in the future. 
+
+In this way, you could invest £1,000 for 1 year, then reinvest it for another 2 years at a rate agreed today; rather than investing money for three years. 
+
+However, according to the no-arbitrage principal, both strategies must produce the same final amount. 
+
+### Formula for Forward Rate 
+
+I will define the variables for the forward rate formula. 
+
+Let:
+- $s_{n_1}$ = spot rate for maturity $n_1$.
+- $s_{n_2}$ = spot rate for maturity $n_2$.
+- $f_{n_1,n_2}$ = annual effective forward rate between years $n_1$ and $n_2$.
+- $n_1$ = start of the future investment period.
+- $n_2$ = end of the future investment period.
+
+Then we can apply the variables to get:
+
+$$
+(1+s_{n_1})^{n_1}(1+f_{n_1,n_2})^{n_2-n_1}=(1+s_{n_2})^{n_2}
+$$
+
+We then rearrange: 
+
+$$
+f_{n_1,n_2}=
+\left(
+\frac{(1+s_{n_2})^{n_2}}{(1+s_{n_1})^{n_1}}
+\right)^{\frac{1}{n_2-n_1}}-1
+$$
+
+This formula calculates the future interest rate, dependent on today's spot rates.
+
+### Forward Rates Using Discount Factors 
+
+Another way of calculating forward rates is via **discount factors**. 
+
+It is given by the formula: 
+
+$$
+(1+f_{n_1,n_2})^{n_2-n_1}
+=\frac{D(n_1)}{D(n_2)}
+$$
+
+Where, $D(n_1)$ and $D(n_2)$ are the discount factors for when the investment starts and ends. 
+
+### Forward Rate Agreement (FRA)
+
+**Definition**: A **forward rate agreement (FRA)** is a contract that fixes an interest rate today for borrowing money or investing money during a future period. This can ensure that the interest rate doesn't fluctuate at all. 
+
+For example, someone could agree today on the interest rate for a loan starting in 2 years and ending in 6 years. 
+
+Then, we can denote the agreed rate as: f_{2,6}. 
+
+**Remark:** FRAs are helpful to borrowers and investors as they help reduce uncertainty about future interest rates. 
+
 
 
 
