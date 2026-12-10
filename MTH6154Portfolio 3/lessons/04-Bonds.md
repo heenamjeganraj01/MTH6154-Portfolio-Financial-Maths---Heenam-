@@ -2,11 +2,11 @@
 
 ## Bonds 
 
-**Key Definition:** A **bond** is a loan made by an investor to a government or company. In return, the investor receives regular payments (interest accounted for) called **coupons**, followed by a final repayment when the bond matures. 
+**Key Definition:** A **bond** represents money lent by an investor to a government or company. In return, the investor receives regular payments (interest accounted for) called **coupons**, followed by a final repayment when the bond matures. 
 
 Some important definitions: 
 
-- **Issue Price:** The amount paid for when the bond is first sold.
+- **Issue Price:** The price paid when the bond is first sold.
 - **Face Value (F):** The stated value of a bond, this amount is usually used to calculate coupons.
 - **Maturity (T):** The time when the bond expires.
 - **Coupons (C):** The regular interest payment to the investor.
@@ -188,7 +188,7 @@ $$
 
 ### Forward Rates 
 
-**Definition:** A **forward rate** is an interest rate agreed for today for borrowing or investing money in the future. 
+**Definition:** A **forward rate** is an interest rate agreed today for borrowing or investing money in the future. 
 
 In this way, you could invest £1,000 for 1 year, then reinvest it for another 2 years at a rate agreed today; rather than investing money for three years. 
 
@@ -249,7 +249,7 @@ Then, we can denote the agreed rate as: $f_{2,6}$.
 
 A spot rate gives one interest rate for the whole investment period, however forward rates give the interest rates for the individual periods. 
 
-A long-term spot rate combines the forward rates for shorter individual periods within in. 
+A long-term spot rate reflects the forward rates for the shorter periods within it (combines). 
 
 For one-year consecutive periods, we get:
 
@@ -499,8 +499,8 @@ Therefore, the bond pays **£6,000** every 6 months, with the final-payment incl
 
 Suppose the no-arbitrage price of **£1,000** zero-coupon bonds each with maturity **1 year is £931**, and the price of **1,000 zero-coupon bonds** each with maturity **3 years is £785**. Calculate:
 
-1. The spot rates $\(s_1\)$ and $\(s_3\)$.
-2. The 2-year forward rate $\(f_{1,3}\)$.
+1. The spot rates $\s_1\$ and $\s_3\$.
+2. The 2-year forward rate $\f_{1,3}\$.
 
 ### Part 1.: Calculate the spot rates 
 
@@ -531,7 +531,7 @@ $$
 V_3 = \frac{785}{1000} = \boxed{0.785}
 $$
 
-Here, $\(V_1\)$ and $\(V_3\)$ represent the **discount factors for Years 1 and 3.**
+Here, $\V_1\$ and $\V_3\$ represent the **discount factors for Years 1 and 3.**
 
 ### Step 3: Calculate the 1-year spot rate (denoted as: $\(s_1\)$):
 
@@ -545,11 +545,11 @@ $$
 
 Where:
 
-- $\(V_n\)$ = present value of £1 received in \(n\) years
-- $\(s_n\)$ = annual spot rate for \(n\) years
-- $\(n\)$ = number of years until maturity
+- $\V_n\$ = present value of £1 received in \(n\) years
+- $\s_n\$ = annual spot rate for \(n\) years
+- $\n\$ = number of years until maturity
 
-We calculate it for Year 1 ($\(s_1\)$):
+We calculate it for Year 1 $s_1$:
 
 $$
 V_1 = \frac{1}{1+s_1}
