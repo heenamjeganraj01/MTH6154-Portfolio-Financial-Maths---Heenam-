@@ -17,3 +17,5 @@ module MTH6154 Financial Mathematics I.
 ## AI use
 
 I wanted to align my calculations and AI told me to use $$ instead of just $ to allow calculations to form on a separate line
+
+Wanted to display answers in a table for making comparison clearer, and used AI to help me find a way to.
