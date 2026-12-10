@@ -441,12 +441,57 @@ $$
 N = 3 \times 2 = 6 \text{ payments}
 $$
 
-The payments occur at:
+The payments occur at the following time intervals:
 
 $$
 T = 0.5,\ 1.0,\ 1.5,\ 2.0,\ 2.5,\ 3.0
 $$
 
+### Step 4: Calculate the final payment 
+
+At the maturity (occurs at Year 3), the investor receives the final coupon and the face value as well: 
+
+$$
+Final payment = F + C
+$$
+
+$$
+= 200,000 + 6,000
+$$
+
+$$
+£206,000
+$$
+
+### Step 5: Write the cash-flow stream
+
+- Year 0.5: £6,000
+- Year 1.0: £6,000
+- Year 1.5: £6,000
+- Year 2.0: £6,000
+- Year 2.5: £6,000
+- Year 3.0: £206,000
+
+### Step 6: Draw cash-flow timeline 
+
+For a clearer visual explanation of the cash-flow stream, we can draw a cash-flow timeline: 
+
+              £6,000  £6,000      £6,000    £6,000    £6,000       £206,000
+                ↑        ↑         ↑         ↑         ↑            ↑ 
+                |        |         |         |         |            |
+    ------------|--------|---------|---------|---------|------------|-------------> Time
+    t=0      t = 0.5   t = 1    t = 1.5.   t = 2     t = 2.5     t = 3
+
+
+### Final answer 
+
+The cash-flow stream at times: \(T = 0.5, 1.0, 1.5, 2.0, 2.5, 3.0\) is:
+
+$$
+\boxed{(£6,000,\ £6,000,\ £6,000,\ £6,000,\ £6,000,\ £206,000)}
+$$
+
+Therefore, the bond pays **£6,000** every 6 months, with the final-payment including the **£200,000** which is the face value. 
 
 
 
