@@ -280,11 +280,109 @@ $$
 **Remark**: Spot rates describe investments starting today, while forward rates describe the interest rates fixed today for investments happening in the future. 
 
 
+## My Example 
+
+### Question 
+
+Queen Mary's k-pop dance society has saved **£3,500** to fund a large dance competition in 3 years. The society wants to invest this money to pay for the competition and is considering two options:
+
+- **Option 1:** Invest for **3** years at a spot rate of **5.5%** per year.
+-  **Option 2:** Invest for *2** years at a spot rate of **4.2%**, then reinvest for one more year at a **forward rate** agreed today.
+
+Calculate the **forward rate** for Year 3 and check whether both options give the **same final amount**. 
+
+### Step 1: Calculate the final value using the 3-year spot rate
+
+The compound interest formula is:
+
+$$
+FV=P(1+s_n)^n
+$$
+
+Where:
+- $FV$ = final value of the investment.
+- $P$ = initial investment (£3,500).
+- $s_n$ = annual spot rate for $n$ years.
+- $n$ = number of years.
+
+We then substitute $s_3=0.055$ and $n=3$:
+
+$$
+FV=3500(1.055)^3
+$$
+
+**Step 1 Answer:**
+
+$$
+{FV=£4,109.84}
+$$
+ 
+### Step 2: Calculate the Forward Rate for Year 3:
+
+The information we already know: 
+
+- $s_2=0.042$ (2-year spot rate).
+- $s_3=0.055$ (3-year spot rate).
+- $f_{2,3}$ = unknown forward rate between Years 2 and 3.
+
+We can use the relationship between spot rates and forward rates to get:
+
+$$
+(1+s_3)^3=(1+s_2)^2(1+f_{2,3})
+$$
+
+We then substitute the values:
+
+$$
+(1.055)^3=(1.042)^2(1+f_{2,3})
+$$
+
+We then rearrange:
+
+$$
+1+f_{2,3}=\frac{(1.055)^3}{(1.042)^2}
+$$
+
+$$
+f_{2,3}=\frac{(1.055)^3}{(1.042)^2}-1
+$$
+
+To get:
+
+$$
+{f_{2,3}=8.15\%}
+$$
+
+### Step 3: Calculate the final value using the forward rate
+
+First, we invest £3,500 for 2 years at the 2-year spot rate of **4.2%**:
+
+$$
+FV_2=3500(1.042)^2
+$$
+
+$$
+{FV_2=£3,800.17}
+$$
+
+Now, we reinvest this amount for one more year using the forward rate we calculated in **step 2**.
+
+We must use the unrounded value for the forward rate to ensure accuracy in our final answer: 
+
+$$
+FV_3=3500(1.042)^2(1.0814885878)
+$$
+
+$$
+{FV_3=£4,109.84}
+$$
 
 
+### Step 4: Compare both Investment Options
 
-
-
-
+| **Investment option** | **Final valu**e |
+|---|---:|
+| 3-year spot rate of 5.5% | £4,109.84 |
+| 2-year spot rate followed by 1-year forward rate | £4,109.84 |
 
 
