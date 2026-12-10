@@ -374,13 +374,13 @@ FV_3=3500(1.042)^2(1.0814885878)
 $$
 
 $$
-{FV_3=£4,109.84}
+FV_3=£4,109.84
 $$
 
 
 ### Step 4: Compare both Investment Options
 
-| **Investment option** | **Final valu**e |
+| **Investment option** | **Final value** |
 |---|---:|
 | 3-year spot rate of 5.5% | £4,109.84 |
 | 2-year spot rate followed by 1-year forward rate | £4,109.84 |
