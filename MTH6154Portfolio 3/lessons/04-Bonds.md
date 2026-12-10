@@ -385,4 +385,12 @@ $$
 | 3-year spot rate of 5.5% | £4,109.84 |
 | 2-year spot rate followed by 1-year forward rate | £4,109.84 |
 
+### Conclusion 
+
+From the table above, the example shows the **no-arbitrage** relationship between **spot rates and forward rates**. 
+
+This means that investing for 3 years at one spot rate gives the same final amount as investing for two years and then reinvesting for another year at the forward fixed rate today. 
+
+The university would receive **£4,109.84**, rounded to 2dp after 3 years under either option assuming all the conditions are met. 
+
 
