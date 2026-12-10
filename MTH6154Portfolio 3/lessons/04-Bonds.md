@@ -350,7 +350,7 @@ $$
 To get:
 
 $$
-{f_{2,3}=8.15\%}
+f_{2,3}=8.15\%
 $$
 
 ### Step 3: Calculate the final value using the forward rate
