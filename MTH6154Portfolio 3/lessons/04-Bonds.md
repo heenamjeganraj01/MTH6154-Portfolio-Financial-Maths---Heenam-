@@ -381,7 +381,7 @@ $$
 ### Step 4: Compare both Investment Options
 
 | **Investment option** | **Final value** |
-|---|---:|
+|---|---|
 | 3-year spot rate of 5.5% | £4,109.84 |
 | 2-year spot rate followed by 1-year forward rate | £4,109.84 |
 
