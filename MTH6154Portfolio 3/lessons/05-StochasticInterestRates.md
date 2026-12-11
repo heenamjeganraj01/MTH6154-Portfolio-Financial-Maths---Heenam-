@@ -206,7 +206,7 @@ $$
 
 ### How to calculate an Investment Value 
 
-We looked at calculating the probability, now we can work backwards to find an Investment Value from a specific probability (given in the question). 
+We looked at calculating the probability, now we can work backwards to find an investment value from a specific probability (given in the question). 
 
 We use the following formula:
 
