@@ -321,7 +321,9 @@ Daniel's expected investment value after t = 3 (years) is: **£2,315.25**, to 2d
 The standard deviation of approximately **£76.45** tells us how much the final value varies from the expected amount, and therefore Daniel can estimate how much money he might have for his trip and how volatile that amount is. 
 
 
+# Solved Exercises
 
+## Exercise 
 
 
 
