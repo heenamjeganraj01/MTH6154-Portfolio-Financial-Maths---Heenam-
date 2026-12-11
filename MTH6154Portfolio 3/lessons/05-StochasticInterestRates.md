@@ -323,7 +323,155 @@ The standard deviation of approximately **£76.45** tells us how much the final 
 
 # Solved Exercises
 
-## Exercise 6 
+## Exercise 1 - Continuously Compounded Interest Rates and Effective Annual Interest Rates
+
+### Question 
+
+The annual interest rate $R$ is random and can take two possible values:
+
+- 3% with probability 0.3
+- 3.5% with probability 0.7
+
+An amount of £$P$ is deposited in one year's time for a period of one year.
+
+Calculate the possible final investment values and their expected values when:
+
+1. $R$ is a continuously compounded interest rate.
+2. $R$ is an effective annual interest rate.
+
+### Solution 
+
+**Step 1: Calculate Question 1 (Final Investment Value for Continuous Compounded Interest Rate)**
+
+As we know investment grows by a factor of $e^R$, with continuous compounding. 
+
+We can use the formula: 
+
+$$
+A = Pe^R
+$$
+
+If interest rate is 3%, we substitute:
+
+$$
+A = Pe^{0.03}
+$$
+
+$$
+= 1.030455P
+$$
+
+If the interest rate is 3.5%, we substitute:
+
+$$
+A = Pe^{0.035}
+$$
+
+$$
+= 1.035620P
+$$
+
+Final investment value: 
+ - $1.030455P$ with probability 0.3
+ - $1.035620P$ with probability 0.7
+
+**Step 2: Finish Question 1 (Expected Final Value for Continuous Compounded Interest Rate)**
+
+To find expectation, we multiply the final amounts by their probabilities and add them up together: 
+
+$$
+E(Pe^R) = 0.3(1.030455P) + 0.7(1.035620P)
+$$
+
+We then factor out $P$:
+
+$$
+= P[0.3(1.030455)+0.7(1.035620)]
+$$
+
+$$
+= P[0.309137+0.724934]
+$$
+
+Final answer: 
+
+$$
+= 1.034070P
+$$
+
+**Step 3: Calculate Question 2 (Final Investment Value for Effective Annual Interest Rate)**
+
+If we have an **effective annual interest rate**, from our notes, investment grows by a factor of $(1+R)$. 
+
+We can use the following formula, as T = 1: 
+
+$$
+A=P(1+R)
+$$
+
+If the interest rate is 3%, we substitute:
+
+$$
+A=P(1+0.03)
+$$
+
+$$
+=1.03P
+$$
+
+If the interest rate is 3.5%, we substitute:
+
+$$
+A=P(1+0.035)
+$$
+
+$$
+=1.035P
+$$
+
+
+
+Final investment value: 
+ - $1.03P$ with probability 0.3
+ - $1.035P$ with probability 0.7
+
+**Step 4: Finish Question 2 (Expected Final Value for Effective Annual Interest Rate)**
+
+We do the same as we did for the **Continuously compounded interest rate** in Question 1: 
+
+$$
+E(P(1+R))=0.3(1.03P)+0.7(1.035P)
+$$
+
+We then factor out $P$:
+
+$$
+=P[0.3(1.03)+0.7(1.035)]
+$$
+
+$$
+=P[0.309+0.7245]
+$$
+
+Final answer: 
+
+$$
+= 1.0335P
+$$
+
+### Conclusion 
+
+The expected final amounts are:
+
+| Interest Rate Method | Expected Final Amount |
+|---|---|
+| Continuous compounding | $1.034070P$ |
+| Effective annual interest | $1.0335P$ |
+
+
+
+
+## Exercise 2 - Random Interest Rates
 
 ### Question 
 
