@@ -148,7 +148,7 @@ where $X$ also follows a normal distribution, with mean $\mu$ and variance $\sig
 
 ### Probability Density Function 
 
-The **probability density function**, also denoted as: PDF**, is useful to describe how the possible values of a random variable is distributed.
+The **probability density function**, also denoted as: **PDF**, is useful to describe how the possible values of a random variable is distributed.
 
 For a log-normal variable $Y$, the formula to calculate the PDF is: 
 
