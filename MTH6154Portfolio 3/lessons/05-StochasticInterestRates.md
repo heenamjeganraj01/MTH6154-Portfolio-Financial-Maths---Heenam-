@@ -159,7 +159,68 @@ Where:
 This formula is conditional on $y>0$, otherwise the PDF is 0. 
 
 
+### Accumulated Investment Value 
 
+When interest rates change every year, as discussed earlier, we multiply the yearly growth factors to find out how much our investment grows over the period. It is given by the formula: 
+
+$$
+S_n = (1+R_0)(1+R_1)\cdots(1+R_{n-1})
+$$
+
+where, $S_n$ is the total growth factor, $R_i$ is the interest rate in year $i$, and $n$ is the number of years.
+
+If the yearly growth factor is independent and follows a log-normal distribution like $Y$, the total growth factor is also log-normal and can be written as: 
+
+$$
+S_n \sim LogNormal(n\mu,n\sigma^2)
+$$
+
+where, $\mu$ and $\sigma^2$ represent the mean and variance of the log taken off one year's growth factor. 
+
+**Why is this useful?** It helps us model how investment grows even when interest rates are uncertain (a problem we faced earlier in our notes). 
+
+### Calculating the Probability of Getting a Certain Amount
+
+We can use the log-normal distribution to calculate the probability (chance) of getting a certain amount of money at the end of the investment time frame.
+
+**Probability of finishing with £x or less:**
+
+$$
+Pr(PS_n \leq x) = \Phi\left(\frac{\ln(x/P)-n\mu}{\sigma\sqrt n}\right)
+$$
+
+Where:
+- $P$ = initial investment.
+- $x$ = amount we want to compare with.
+- $n$ = number of years.
+- $\Phi$ = standard normal cumulative distribution function, used to find probabilities.
+
+
+**Probability of finishing with more than £x:**
+
+$$
+Pr(PS_n>x) = 1-\Phi\left(\frac{\ln(x/P)-n\mu}{\sigma\sqrt n}\right)
+$$
+
+**Remark: We subtract 1 here as the investment must finish either above/or below the amount $x$. 
+
+### How to calculate an Investment Value 
+
+We looked at calculating the probability, now we can work backwards to find an Investment Value from a specific probability (given in the question). 
+
+We use the following formula:
+
+$$
+x_\alpha = P e^{n\mu+\sigma\sqrt n\,\Phi^{-1}(\alpha)}
+$$
+
+Where:
+- $x_\alpha$ = investment value we want to find.
+- $\alpha$ = probability of finishing at or below that value.
+- $\Phi^{-1}(\alpha)$ = standard normal value for probability $\alpha$.
+
+
+**Why is this useful?** Suppose we are given an alpha value of: $\alpha=0.25$, we can then find an amount that our investment will have a 75% chance of finishing with more than that amount. 
 
 
 
