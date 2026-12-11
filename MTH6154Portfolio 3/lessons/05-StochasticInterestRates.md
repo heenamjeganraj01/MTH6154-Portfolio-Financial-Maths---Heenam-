@@ -323,7 +323,122 @@ The standard deviation of approximately **£76.45** tells us how much the final 
 
 # Solved Exercises
 
-## Exercise 
+## Exercise 6 
+
+### Question 
+
+An investment has a random annual interest rate $R$:
+
+- 3% with probability 0.3
+- 3.5% with probability 0.7
+
+The interest is compounded continuously, meaning the investment grows by a factor of $e^R$ over one year.
+
+Calculate:
+
+1. The expected interest rate $E(R)$.
+2. The growth factor using the expected interest rate, $e^{E(R)}$.
+3. The expected growth factor, $E(e^R)$.
+4. Explain whether the answers to (b) and (c) should be equal.
+
+
+### Solution 
+
+**Calculate Question 1. (the expected interest rate)**
+
+In this example, the expected interest rate is found by multiplying each possible outcome by its probability and then we add them together to get: 
+
+$$
+E(R)=0.3(0.03)+0.7(0.035)
+$$
+
+$$
+=0.009+0.0245
+$$
+
+Final answer: 
+
+$$
+0.0335=3.35\%
+$$
+
+Therefore, the expected annual interest rate is **$3.5%$**. 
+
+**Calculate Question 2. (the growth factor)**
+
+As the interest rate is compounded continuously, we use the following formula for growth rate: $e^R$.
+We use our answer from Question 1 to calculate the growth rate: 
+
+$$
+e^{E(R)}=e^{0.0335}
+$$
+
+$$
+1.034067
+$$
+
+This means that an investment would grow by **3.41**, to 2dp in one year if the interest rate was fixed at the expected value of **3.35%**. 
+
+**Calculate Question 3. (the expected growth factor)**
+
+In this question, we do not use the expected interest rate. Now, we calculate the growth factor for each possible interest rate and then multiply by its probability. We use the following formula: 
+
+$$
+E(e^R)=0.3e^{0.03}+0.7e^{0.035}
+$$
+
+We calculate each growth factor: 
+
+$$
+e^{0.03}\approx1.030455
+$$
+
+$$
+e^{0.035}\approx1.035620
+$$
+
+We use an approximate here as we want our answer to be as mathematically accurate as possible. 
+
+We then substitute by multiplying them with their probabilities : 
+
+$$
+E(e^R)=0.3(1.030455)+0.7(1.035620)
+$$
+
+$$
+=0.309137+0.724934
+$$
+
+Final answer: 
+
+$$
+{1.034070}
+$$
+
+Therefore, we get an expected growth rate of **1.04** to 2dp. 
+
+**Calculate Question 4. (Should the answers to Question 2&3 be equal?)**
+
+No. As from our calculations, we get: 
+
+$$
+e^{E(R)}\approx1.034067
+$$
+
+$$
+E(e^R)\approx1.034070
+$$
+
+The values are close but not the same. 
+
+
+
+
+
+
+
+
+
 
 
 
