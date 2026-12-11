@@ -468,7 +468,7 @@ The expected final amounts are:
 | Continuous compounding | $1.034070P$ |
 | Effective annual interest | $1.0335P$ |
 
-We can see **continuous compounding** gives us a slight higher expected value because interest is compounded continuously rather using **effective annual growth factor** of $(1+R)$. 
+We can see **continuous compounding** gives us a slightly higher expected value because interest is compounded continuously rather than using an **effective annual growth factor** of $(1+R)$. 
 
 
 ## Exercise 2 - Random Interest Rates
