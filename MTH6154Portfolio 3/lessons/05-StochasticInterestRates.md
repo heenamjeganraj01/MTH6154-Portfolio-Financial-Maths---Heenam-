@@ -66,7 +66,8 @@ $$
 
 The symbol \(\prod\) in the equation above means multiplying all the yearly growth factors together to get our final value of our investment: \(PS_n\). 
 
-If every year's interest rate, denoted as,$R_i$, has mean \(\mu\) and variance \(\sigma^2\), we can say the following:
+If every year's interest rate, denoted as,$R_i$, has mean $\(\mu\)$ and variance 
+$\(\sigma^2\)$, we can say the following:
 
 **Expected accumulated value:**
 
