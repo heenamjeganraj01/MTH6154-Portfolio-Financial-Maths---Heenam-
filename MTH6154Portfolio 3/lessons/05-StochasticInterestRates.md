@@ -105,6 +105,21 @@ $$
 A_n=(A_{n-1}+P)(1+R_{n-1})
 $$
 
+which means we add the new deposit to our existing accumulated balance, before we apply that year's interest rate. 
+
+To calculate the expected value:
+
+$$
+E[A_n]=(E[A_{n-1}]+P)(1+\mu)
+$$
+
+For \(\mu\neq0\), we can simplify this to:
+
+$$
+E[A_n]=P(1+\mu)\frac{(1+\mu)^n-1}{\mu}
+$$
+
+**Remark**: If \(\mu=0\), then \(E[A_n]=Pn\), it means that the expected value equals the total amount deposited. 
 
 
 
