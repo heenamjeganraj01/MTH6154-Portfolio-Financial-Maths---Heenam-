@@ -578,5 +578,5 @@ $$
 
 ## Spreadsheet
 
-[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
+[Download Week 1 Interest Rate Calculator](../../spreadsheets/01-InterestRates.xlsx): what it
 does, which cells to change and what to look at.
