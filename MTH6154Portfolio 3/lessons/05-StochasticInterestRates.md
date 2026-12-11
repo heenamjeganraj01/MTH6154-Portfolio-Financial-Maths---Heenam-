@@ -12,16 +12,17 @@ $$
 
 As $R$ is not fixed, the final value is also **uncertain**. 
 
-We can use the **expected value**, denoted as $E(x)$ to find the average amount we would receive if the investment was repeated multiple times: 
+We can use the **expected value**, denoted as $E(x)$ to find the average amount we would receive if the investment was repeated multiple times:
 
 $$
 E[P(T)]=P\,E[(1+R)^T]
 $$
 
+which is the average final investment value, after taking into account different possible interest rates and the probabilities of them being set when investing. 
+
 We can also use the **variance** to measure how the final value obtained might differ from its average (expected value): 
 
-$$
-\operatorname{Var}(P(T))=P^2\operatorname{Var}((1+R)^T)
-$$
+
+
 
 
