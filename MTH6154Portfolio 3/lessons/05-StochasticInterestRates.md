@@ -66,7 +66,7 @@ $$
 
 The symbol \(\prod\) in the equation above means multiplying all the yearly growth factors together to get our final value of our investment: \(PS_n\). 
 
-If every year's interest rate, denoted as,$R_i$, has mean $mu$ and variance $sigma^2$, we can say the following:
+If every year's interest rate, denoted as,$R_i$, has mean \(\mu\) and variance \(\sigma^2\), we can say the following:
 
 **Expected accumulated value:**
 
@@ -78,16 +78,33 @@ $$
 
 
 $$
-\mathrm{Var}(PS_n) = P^2 \left[((1+\mu)^2+\sigma^2)^n-(1+\mu)^{2n}\right]
+{Var}(PS_n) = P^2 \left[((1+\mu)^2+\sigma^2)^n-(1+\mu)^{2n}\right]
 $$
 
 which measures how much the final investment value can vary when interest rates change randomly each year. 
 
 Where: 
-- $P$: money one invests at the start
+- $P$: Money one invests at the start
 - $S_n$: How much £1 grows after $n$ years
 - $PS_n$: The final investment value
-- $mu$
+- \(\mu\): Average yearly interest rate
+- \(\sigma^2\): Variance of the yearly interest rates (how spread out the rates are from the expected value)
+- $m$: Number of years
+- $Var(PS_n)$: How much the final investment value varies
+
+The higher the variance of the interest rates, the uncertainty of how much money we will have at the end of the investment increases. 
+
+### 4.2.2 Growth of Regular Deposits 
+
+Up until now, we have been talking about investing once. What if we deposit an amount $P$ at the beginning of every year? 
+
+If $A_n$ is the accumulated value after $n$ years, which is just before the next deposit. We start off with $A_0 = 0$:
+
+$$
+A_n=(A_{n-1}+P)(1+R_{n-1})
+$$
+
+
 
 
 
