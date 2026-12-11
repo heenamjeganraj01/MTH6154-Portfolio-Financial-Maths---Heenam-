@@ -100,7 +100,7 @@ Where:
 
 The higher the variance of the interest rates, the uncertainty of how much money we will have at the end of the investment increases. 
 
-### 4.2.2 Growth of Regular Deposits 
+### Growth of Regular Deposits 
 
 Up until now, we have been talking about investing once. What if we deposit an amount $P$ at the beginning of every year? 
 
@@ -121,7 +121,7 @@ $$
 When the average interest rate is not zero, we can also calculate it directly like this:
 
 $$
-E[A_n]=P(1+\mu)\frac{(1+\mu)^n-1}{\mu}
+E[A_n]=\frac{P(1+\mu)(1+\mu)^n-1}{\mu}
 $$
 
 **Remark**: If $\(\mu=0\)$, then $\(E[A_n]=Pn\)$; which means that the expected value equals the total amount deposited. 
