@@ -64,6 +64,11 @@ $$
 S_n=\prod_{i=0}^{n-1}(1+R_i)
 $$
 
+where: 
+- $(S_n)$: how much £1 grows after $n$ years
+- $(R_i)$: interest rate in year $i$
+- $n$: number of years
+
 The symbol $\(\prod\)$ in the equation above means multiplying all the yearly growth factors together to get our final value of our investment: $\(PS_n\)$. 
 
 If every year's interest rate, denoted as,$\(\R_i\)$, has mean $\(\mu\)$ and variance 
