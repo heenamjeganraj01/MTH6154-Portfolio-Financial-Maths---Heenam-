@@ -578,5 +578,30 @@ $$
 
 ## Spreadsheet
 
-[Download Week 1 Interest Rate Calculator](../../spreadsheets/01-InterestRates.xlsx): what it
-does, which cells to change and what to look at.
+[Download Week 1 Interest Rate Calculator](../../spreadsheets/01-InterestRates.xlsx)
+
+
+### What the spreadsheet does
+
+This spreadsheet compares how an initial investment grows using simple, compound and continuous interest. It calculates the final investment values, the effective annual interest rate and displays a line chart comparing the three methods to show them in effect side-by-side.
+
+### How to use the spreadsheet
+
+The light-blue cells are the inputs that can be changed:
+
+- **C6:** Initial deposit (£).
+- **C7:** Annual interest rate (%).
+- **C8:** Number of years invested.
+- **C9:** Number of times interest is compounded per year.
+
+Changing these inputs automatically updates the relevant calculations and the final investment values for different types of interest rates.
+
+### Understanding the results
+
+- **F6–F8:** Show the final investment values for simple, compound and continuous interest.
+- **F9:** Shows the effective annual interest rate.
+- **Line chart:** Compares investment growth from Year 0 to Year 10.
+
+Simple interest grows more slowly because interest is only earned on the initial deposit. Compound interest grows faster because interest is also earned on previous interest. Continuous interest gives a slightly higher value because compounding happens continuously.
+
+The compound and continuous interest lines overlap because their values are very similar and they show the same results. 
