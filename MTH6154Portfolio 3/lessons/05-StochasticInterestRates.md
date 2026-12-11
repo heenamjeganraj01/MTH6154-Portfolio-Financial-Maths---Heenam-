@@ -64,8 +64,30 @@ $$
 S_n=\prod_{i=0}^{n-1}(1+R_i)
 $$
 
-The symbol $prod$ 
+The symbol \(\prod\) in the equation above means multiplying all the yearly growth factors together to get our final value of our investment: \(PS_n\). 
 
+If every year's interest rate, denoted as,$R_i$, has mean $mu$ and variance $sigma^2$, we can say the following:
+
+**Expected accumulated value:**
+
+$$
+E(PS_n)=P(1+\mu)^n
+$$
+
+**Variance of accumulated value:**
+
+
+$$
+\mathrm{Var}(PS_n) = P^2 \left[((1+\mu)^2+\sigma^2)^n-(1+\mu)^{2n}\right]
+$$
+
+which measures how much the final investment value can vary when interest rates change randomly each year. 
+
+Where: 
+- $P$: money one invests at the start
+- $S_n$: How much £1 grows after $n$ years
+- $PS_n$: The final investment value
+- $mu$
 
 
 
