@@ -121,7 +121,7 @@ $$
 When the average interest rate is not zero, we can also calculate it directly like this:
 
 $$
-E[A_n]=\frac{P(1+\mu)(1+\mu)^n-1}{\mu}
+E[A_n]=\frac{P(1+\mu)((1+\mu)^n-1)}{\mu}
 $$
 
 **Remark**: If $\(\mu=0\)$, then $\(E[A_n]=Pn\)$; which means that the expected value equals the total amount deposited. 
