@@ -88,8 +88,8 @@ Where:
 - $P$: Money one invests at the start
 - $S_n$: How much £1 grows after $n$ years
 - $PS_n$: The final investment value
-- \(\mu\): Average yearly interest rate
-- \(\sigma^2\): Variance of the yearly interest rates (how spread out the rates are from the expected value)
+- $\(\mu\)$: Average yearly interest rate
+- $\(\sigma^2\)$: Variance of the yearly interest rates (how spread out the rates are from the expected value)
 - $m$: Number of years
 - $Var(PS_n)$: How much the final investment value varies
 
