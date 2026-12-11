@@ -54,7 +54,7 @@ Again, this is different from calculating the doubling time using the average in
 
 ## Varying Interest Rate Model
 
-In this mode, the interest rate denoted as: $\(\R_i\)$ can change every year. We also assume that the interest rates are **independent** and **identically distributed (i.i.d)**, which means that one year's rate does not affect another year's interest rate and each year's interest rates have the same possible values and same chance of happening. 
+In this mode, the interest rate denoted as: $(R_i)$ can change every year. We also assume that the interest rates are **independent** and **identically distributed (i.i.d)**, which means that one year's rate does not affect another year's interest rate and each year's interest rates have the same possible values and same chance of happening. 
 
 ## Growth of a Single Deposit
 
