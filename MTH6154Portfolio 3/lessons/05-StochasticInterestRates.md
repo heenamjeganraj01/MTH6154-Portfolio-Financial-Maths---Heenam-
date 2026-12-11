@@ -216,7 +216,7 @@ We looked at calculating the probability, now we can work backwards to find an i
 We use the following formula:
 
 $$
-x_\alpha = P e^{n\mu+\sigma\sqrt n\,\Phi^{-1}(\alpha)}
+x_\alpha = P e^{n\mu+\sigma\sqrt n\\Phi^{-1}(\alpha)}
 $$
 
 Where:
