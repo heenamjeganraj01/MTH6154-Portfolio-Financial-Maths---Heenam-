@@ -227,6 +227,101 @@ Where:
 
 **Why is this useful?** Suppose we are given an alpha value of: $\alpha=0.25$, we can then find an amount that our investment will have a 75% chance of finishing with more than that amount. 
 
+# My Example - Saving for a Trip to Tokyo 
+
+### Question 
+
+Daniel is saving for a trip to Japan. He invests **£2,000** into a savings account for **3 years**. 
+
+The annual interest rate changes randomly each year. Assume the yearly rates are independent and have the following attributes: 
+
+- Mean interest rate: $\mu = 0.05$ (5%)
+- Variance: $\sigma^2 = 0.0004$
+- Initial investment: $P = £2,000$
+- Investment period: $n = 3$ years
+
+
+**Calculate:**
+
+1. The expected investment value after 3 years.
+2. The variance and standard deviation of the final investment value.
+3. Explain what the results mean.
+
+### Solution
+
+**Step 1: Calculate Question 1. (Expected Investment Value)**
+
+We use the formula to calculate Expected Investment Value: 
+
+$$
+E[PS_n] = P(1+\mu)^n
+$$
+
+We then substitute the following values given to us from the question: 
+
+$$
+E[PS_3] = 2000(1+0.05)^3
+$$
+
+$$
+= 2000(1.05)^3
+$$
+
+$$
+= £2,315.25
+$$
+
+Therefore, Daniel expects to have **£2,315.25** after 3 years. 
+
+**Step 2: Calculate Question 2. (Variance)**
+
+To calculate the variance, we use the following formula: 
+
+$$
+Var(PS_n) = P^2[((1+\mu)^2+\sigma^2)^n-(1+\mu)^{2n}]
+$$
+
+We then substitute the values given to us from the question 
+
+$$
+Var(PS_3) = 2000^2[((1.05)^2+0.0004)^3-(1.05)^6]
+$$
+
+$$
+= 4,000,000[(1.1029)^3-(1.05)^6]
+$$
+
+To get approximately: 
+
+$$
+\approx 5,844.67
+$$
+
+**Step 3: Finish Calculating Question 2. (Standard Deviation):**
+
+From our summary notes, we know that standard deviation is the square root of variance. So we can use the following formula:
+
+$$
+SD(PS_3) = \sqrt{Var(PS_3)}
+$$
+
+$$
+= \sqrt{5844.67}
+$$
+
+To get approximately: 
+
+$$
+\approx £76.45
+$$
+
+**Step 4: Calculate Question 3. (What do the results mean?)**
+
+Daniel's expected investment value after t = 3 (years) is: **£2,315.25**, to 2dp. 
+The standard deviation of approximately **£76.45** tells us how much the final value varies from the expected amount, and therefore Daniel can estimate how much money he might have for his trip and how volatile that amount is. 
+
+
+
 
 
 
