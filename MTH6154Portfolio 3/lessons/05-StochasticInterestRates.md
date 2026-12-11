@@ -23,13 +23,13 @@ which is the average final investment value, after taking into account different
 We can also use the **variance** to measure how the final values of the investment differs from its average (expected value) - the spread of the investment values around the expectation : 
 
 $$
-\mathrm{Var}(P(T)) = P^{2}\mathrm{Var}\left((1+R)^{T}\right)
+Var(P(T)) = P^2 Var((1+R)^T)
 $$
 
 The **standard deviation** is the square root of variance, and shows a more easier interpretation of the spread of the final investment values but in pounds $£$:
 
 $$
-\mathrm{SD}(P(T)) = \sqrt{\mathrm{Var}(P(T))}
+SD(P(T)) = \sqrt{Var(P(T))}
 $$
 
 However, the average interest rate does not always give the same result as averaging the money you could potentially end up with, as different interest rates have different amounts of compound interest. 
@@ -113,13 +113,53 @@ $$
 E[A_n]=(E[A_{n-1}]+P)(1+\mu)
 $$
 
-For \(\mu\neq0\), we can simplify this to:
+When the average interest rate is not zero, we can also calculate it directly like this:
 
 $$
 E[A_n]=P(1+\mu)\frac{(1+\mu)^n-1}{\mu}
 $$
 
-**Remark**: If \(\mu=0\), then \(E[A_n]=Pn\), it means that the expected value equals the total amount deposited. 
+**Remark**: If $\(\mu=0\)$, then $\(E[A_n]=Pn\)$; which means that the expected value equals the total amount deposited. 
+
+The variance can also be calculated using this formula:
+
+$$
+Var(A_n) = ((1+\mu)^2+\sigma^2)Var(A_{n-1})+\sigma^2(E[A_{n-1}]+P)^2
+$$
+
+which measures uncertainty that builds up as we deposit money each year. 
+
+## Log-Normally Distributed Interest Rates
+
+**Log-Normal Distribution** is useful for showing a clear picture for investment growth because the growth factor $\(1+R\)$ is always greater than or equal to 0. 
+
+The variable $Y$ follows a log-normal distribution if its natural logarithm $(\lnY\)$ also follows a normal distribution: 
+
+$$
+Y = e^X
+$$
+
+where $X$ also follows a normal distribution. 
+
+### Probability Density Function 
+
+The **probability density function**, also denoted as: PDF**, is useful to describe how the possible values of a random variable is distributed.
+
+For a log-normal variable $Y$, the formula to calculate the PDF is: 
+
+$$
+f_Y(y) = \frac{e^{-(\ln y-\mu)^2/(2\sigma^2)}}{y\sigma\sqrt{2\pi}}
+$$
+
+Where:
+- $y$ = a possible positive value of $Y$.
+- $\mu$ = mean of $\ln Y$.
+- $\sigma$ = standard deviation of $\ln Y$.
+
+This formula is conditional on $y>0$, otherwise the PDF is 0. 
+
+
+
 
 
 
