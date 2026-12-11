@@ -64,7 +64,7 @@ $$
 S_n=\prod_{i=0}^{n-1}(1+R_i)
 $$
 
-The symbol \(\prod\) in the equation above means multiplying all the yearly growth factors together to get our final value of our investment: \(PS_n\). 
+The symbol $\(\prod\)$ in the equation above means multiplying all the yearly growth factors together to get our final value of our investment: $\(PS_n\)$. 
 
 If every year's interest rate, denoted as,$\(\R_i\)$, has mean $\(\mu\)$ and variance 
 $\(\sigma^2\)$, we can say the following:
