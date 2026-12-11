@@ -20,8 +20,51 @@ $$
 
 which is the average final investment value, after taking into account different possible interest rates and the probabilities of them being set when investing. 
 
-We can also use the **variance** to measure how the final value obtained might differ from its average (expected value): 
+We can also use the **variance** to measure how the final values of the investment differs from its average (expected value) - the spread of the investment values around the expectation : 
 
+$$
+\mathrm{Var}(P(T)) = P^{2}\mathrm{Var}\left((1+R)^{T}\right)
+$$
+
+The **standard deviation** is the square root of variance, and shows a more easier interpretation of the spread of the final investment values but in pounds $£$:
+
+$$
+\mathrm{SD}(P(T)) = \sqrt{\mathrm{Var}(P(T))}
+$$
+
+However, the average interest rate does not always give the same result as averaging the money you could potentially end up with, as different interest rates have different amounts of compound interest. 
+
+## Doubling Time 
+
+**Definition:** The time needed for an investment to double. 
+
+Doubling time is given by the formula: 
+
+$$
+T=\frac{\ln 2}{\ln(1+R)}
+$$
+
+If $R$ is random, it means that doubling time is also random (uncertain), and its expected value is denoted by: 
+
+$$
+E[T]=E\left[\frac{\ln 2}{\ln(1+R)}\right]
+$$
+
+Again, this is different from calculating the doubling time using the average interest rate. 
+
+## Varying Interest Rate Model
+
+In this mode, the interest rate denoted as: $R_i$ can change every year. We also assume that the interest rates are **independent** and **identically distributed (i.i.d)**, which means that one year's rate does not affect another year's interest rate and each year's interest rates have the same possible values and same chance of happening. 
+
+## Growth of a Single Deposit
+
+Let's say we invest an amount $P$ and leave it for $n$ years. The growth factor for £1 would be: 
+
+$$
+S_n=\prod_{i=0}^{n-1}(1+R_i)
+$$
+
+The symbol $prod$ 
 
 
 
