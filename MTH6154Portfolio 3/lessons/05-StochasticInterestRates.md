@@ -131,7 +131,7 @@ which measures uncertainty that builds up as we deposit money each year.
 
 ## Log-Normally Distributed Interest Rates
 
-**Log-Normal Distribution** is useful for showing a clear picture for investment growth because the growth factor $\(1+R\)$ is always greater than or equal to 0. 
+**Log-Normal Distribution** is useful for showing a clear picture for investment growth because the growth factor $(1+R)$ is always greater than or equal to 0. 
 
 The variable $Y$ follows a log-normal distribution if its natural logarithm $lnY$ also follows a normal distribution: 
 
@@ -202,7 +202,7 @@ $$
 Pr(PS_n>x) = 1-\Phi\left(\frac{\ln(x/P)-n\mu}{\sigma\sqrt n}\right)
 $$
 
-**Remark: We subtract 1 here as the investment must finish either above/or below the amount $x$. 
+**Remark: We subtract the probability from 1 as the investment must finish either above/or below the amount $x$. 
 
 ### How to calculate an Investment Value 
 
