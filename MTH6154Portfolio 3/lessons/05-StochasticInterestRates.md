@@ -144,7 +144,7 @@ $$
 Y = e^X
 $$
 
-where $X$ also follows a normal distribution. 
+where $X$ also follows a normal distribution, with mean $/mu$ and variance $\sigma^2$. 
 
 ### Probability Density Function 
 
