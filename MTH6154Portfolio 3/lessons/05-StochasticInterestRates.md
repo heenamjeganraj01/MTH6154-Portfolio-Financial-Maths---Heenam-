@@ -1,5 +1,7 @@
 # 5. Stochastic Interest Rates
 
+## Summary
+
 **Definition:** Stochastic interest rates are **interest rates that are uncertain and change randomly, therefore they are not fixed**. In the previous chapters, we have been covering content where interest rates were known. In this chapter, we now use probability to estimate how much an investment could grow and how uncertain the final amount is.
 
 ## Fixed Interest Rate Model
