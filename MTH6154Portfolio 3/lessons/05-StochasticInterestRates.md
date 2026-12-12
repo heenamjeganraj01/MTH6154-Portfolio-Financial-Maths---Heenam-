@@ -602,7 +602,7 @@ The student can use this spreadsheet to see how these changes affect the person'
 I highlighted the cells, that the student can change, in **light blue**: 
 
 - **C6- Initial Savings (£):** You can change how much money you start off with.
-- **C7 - Expected Interest Rate (%):** You can change the average interest rate you expected to get
+- **C7 - Expected Interest Rate (%):** You can change the average interest rate you expect to get
 - **C8 - Rate Uncertainty (%):** You can change how much interest rate can fluctuate every year.
 
 ### What The Results Mean 
