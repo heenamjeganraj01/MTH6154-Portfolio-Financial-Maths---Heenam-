@@ -194,7 +194,7 @@ $$
 
 **Inflation** means prices increase over time, which reduces the purchasing power of money. 
 
-Let $r_{\mathrm{inf}}$ be the annual inflation rate, and  $r_a$ the ** real interest rate**, which measures how much our purchasing power increases. 
+Let $r_{\mathrm{inf}}$ be the annual inflation rate, and  $r_a$ the **real interest rate**, which measures how much our purchasing power increases. 
 
 If the effective annual interest rate is $r$, the balance after one year is $P(1+r)$, but its purchasing power in today's money is: 
 
