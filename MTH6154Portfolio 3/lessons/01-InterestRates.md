@@ -653,7 +653,9 @@ The light-blue cells are the inputs that can be changed:
 - **C8:** Number of years invested.
 - **C9:** Number of times interest is compounded per year.
 
-Changing these inputs automatically updates the relevant calculations and the final investment values for different types of interest rates.
+Changing these inputs automatically updates the relevant calculations and the final investment values for different types of interest rates. 
+
+They will also change the output displayed on the line graph.
 
 ### Understanding the results
 
