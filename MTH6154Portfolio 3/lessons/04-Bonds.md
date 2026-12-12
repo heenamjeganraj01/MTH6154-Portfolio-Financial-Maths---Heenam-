@@ -734,5 +734,14 @@ The spreadsheet can help the student calculate the **bond price** (how much the 
 
 I highlighted the cells in **light blue**, which can be edited by the student: 
 
--**C6 Face Value:** 
+- **C6-Face Value (£):** You can change how much money the investor gets back at the end of the time period.
+- **C7 - Annual Coupon Rate (%):** You can change how much interest the investor receives every year.
+- **C8 - Years to Maturity (years):** You can change the duration of the bond (how long it lasts).
+- **C9 - Market Yield (%):** You change the interest rate which is used to calculate how much the bond is worth today.
+- **C24 - Market Bond Price (£):** You can change the price for the bond to find out how much return an investor could get.
+
+## What the Results Mean 
+
+
+
 
