@@ -767,7 +767,7 @@ I highlighted the cells in **light blue**, which can be edited by the student:
 
 ### Finding Yield from Bond Price 
 4. Change **C24** from **£950**. Use Excel command **Goal Seek** and set price difference in **C26** to 0 by changing **market yield in C9**.
-   - **Expected Result:** You will get a yield of around **6.46&**
+   - **Expected Result:** You will get a yield of around **6.46**
   
   
 
