@@ -742,6 +742,33 @@ I highlighted the cells in **light blue**, which can be edited by the student:
 
 ### What the Results Mean 
 
+1. **Bond Cash Flows**: It shows you how much interest you receive each year and when you get your original £1,000 back. It also shows you how much each payment is worth today.
+2. **Bond Results**: It shows you the yearly interest payment and how much the bond is worth today. It also looks at whether the bond is selling at **premium** (more than £1,000), **discount** (less than £1,000) or at **par** (exactly £1,000).
+3. **Yield from Market Price**: It shows you the bond's price compared to the price the student enters in the spreadsheet. We use the Excel function: **Goal Seek** to find the yield that makes the two prices equal.
+4. **Bond Price Sensitivity**: It shows how the bond's price changes when market yields change. It looks at whether the price increases or decreases.
+5. **Bond Price Vs Market Yield Graph**: It is a downward -sloping curve. This graph shows the relationship between market yields and bond prices:
+   - When market yields increase, bond prices fall.
+   - When market yields decrease, bond prices rise.
+ The curve is not a straight line, as the relationship between the two variables are not linear: bond prices do not change at a constant rate.
 
+### Spreadsheet Exercises 
+
+### Change Market Yield 
+
+1. Change **C9** from **6% to 4%**:
+   - **Expected Result:** The bond price should increases from **£965.35 to £1,036.30**
+2. Change **C9 to 8%**:
+   - **Expected Result:** The bond price should decrease to around **£900.64**
+
+
+### Change Coupon Rate
+3. Change **C7** from **5% to 7%**:
+   - **Expected Result:** The yearly interest payments and bond price increases
+
+### Finding Yield from Bond Price 
+4. Change **C24** from **£950**. Use Excel command **Goal Seek** and set price difference in **C26** to 0 by changing **market yield in C9**.
+   - **Expected Result:** You will get a yield of around **6.46&**
+  
+  
 
 
