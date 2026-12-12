@@ -589,6 +589,25 @@ The values are close but not the same.
 
 [Download the Week 5 Stochastic Interest Rate Simulator](../../spreadsheets/05-StochasticInterestRates.xlsx)
 
+### What The Spreadsheet Does 
+
+This spreadsheet shows the student how savings grow when interest rates are not constant and change randomly. 
+
+The spreadsheet models a scenario where someone invests **£2,500 for five years**. Instead of receiving the same interest rate every year, the rate changes randomly (this is where I use the RAND function in Excel). 
+
+The student can use this spreadsheet to see how these changes affect the person's final savings and they can compare different possible results. 
+
+### How To Use Spreadsheet 
+
+I highlighted the cells, that the student can change, in **light blue**: 
+
+- **C6- Initial Savings (£):** You can change how much money you start off with.
+- **C7 - Expected Interest Rate (%):** You can change the average interest rate you expected to get
+- **C8 - Rate Uncertainty (%):** You can change how much interest rate can fluctuate every year.
+
+### What The Results Mean 
+
+
 
 
 
