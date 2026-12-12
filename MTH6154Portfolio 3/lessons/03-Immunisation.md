@@ -925,12 +925,16 @@ However, if we replace the 25 year-old bonds with 5 year-old bonds it would make
 
 
 
-To conclude, first-order immunisation is achieved using **£71.2 million in future bond payments** and **£11.6** million in the bank. 
+To conclude, first-order immunisation is achieved by using **£71.2 million in future bond payments** and **£11.6** million in the bank. 
 
 
 ## Spreadsheet
 
 [Download the Week 3 Immunisation Calculator](../../spreadsheets/03-Immunisation.xlsx)
 
+### What the Spreadsheet Does 
 
+The spreadsheets allow you to model a real-life scenario. A company needs to pay £10,000 in 5 years. The company also has investments that pay money in Years 3 and 7 to help cover this cost. 
+
+By using this spreadsheet, the student can calculate the **present value (PV)**, **duration**, and **convexity** of the investments and the future payment. Then, the spreadsheet checks whether these investments can protect the company and still cover the cost against small changes in the interest rates. 
 
