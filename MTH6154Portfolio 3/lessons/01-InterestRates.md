@@ -34,15 +34,22 @@ The same applies to a savings situation.
 Compound interest means earning interest on both your original money and previously earned interest. This means the balance can grow faster over time.
 
 When interest is added once a year, called **annual compounding**, the amount after $T$ years is:
-$P(T)$ = $P(1+r)^T$
+
+$$
+P(T) = P(1+r)^T
+$$
 
 For example when T=1: 
 
-$P(1) = P(1+r)$
+$$
+P(1) = P(1+r)
+$$
 
 However, banks may add interest more frequently. If interest is compounded $n$ times per year for $T$ years, where each period uses the rate $r/n$: 
 
-$P(T) = P\left(1+\frac{r}{n}\right)^{nT}$
+$$
+P(T) = P\left(1+\frac{r}{n}\right)^{nT}
+$$
 
 where: 
 - $P$ = initial principal
@@ -62,7 +69,9 @@ Examples of compounding frequencies:
 Here, T is the number of years. 
 
 For semiannual compounding (n=2):
-$P(T) = P\left(1+\frac{r}{2}\right)^{2T}$
+$$
+P(T) = P\left(1+\frac{r}{2}\right)^{2T}
+$$
 
 More frequent compounding, generally increases the accumulated balance if $r$ >0. 
 
@@ -70,19 +79,22 @@ More frequent compounding, generally increases the accumulated balance if $r$ >0
 
 The **effective annual rate**, **$r_{\mathrm{eff}}$**, measures the actual yearly return, after accounting for how often interest is added:
 
-$r_{\mathrm{eff}}=\left(1+\frac{r}{n}\right)^n-1$
+$$
+r_{\mathrm{eff}}=\left(1+\frac{r}{n}\right)^n-1
+$$
 
 This allows rates with different compounding frequencies to be compared.
 
 #### Continuous Compounding 
 With **continuous compounding**, interest is added increasingly frequently. In notation: $n\to\infty\$: 
 
-$\lim_{n\to\infty}P\left(1+\frac rn\right)^{nT}
-=Pe^{rT}$
 
 Therefore: 
 
-$P(T)=Pe^{rT},\qquad r_{\mathrm{eff}}=e^r-1$
+$$
+P(T)=Pe^{rT},\qquad r_{\mathrm{eff}}=e^r-1
+$$
+
 Using the **effective annual rate**, we can also write $\(P(T)=P(1+r_{\mathrm{eff}})^T\)$. These formulas also apply to loans when no repayments are made. 
 
 #### Doubling Time
@@ -91,7 +103,12 @@ Using the **effective annual rate**, we can also write $\(P(T)=P(1+r_{\mathrm{ef
 
 Let $T$ represent the amount of years it takes an amount $P$ to double, we have 
 
-$\[2P=Pe^{rT}\quad\Rightarrow\quad\boxed{T=\frac{\ln2}{r}\approx\frac{0.693}{r}}\]$, by rearranging to solve $T$.
+
+$$
+2P = Pe^{rT} \quad \Rightarrow \quad T = \frac{\ln 2}{r} \approx \frac{0.693}{r}
+$$
+
+by rearranging to solve $T$.
 
 The **Rule of 72** is a quick estimate: 
 $\[T\approx\frac{72}{R}\]$,
@@ -587,7 +604,7 @@ $$
 
 ### What the spreadsheet does
 
-This spreadsheet compares how an initial investment grows using simple, compound and continuous interest. It calculates the final investment values, the effective annual interest rate and displays a line chart comparing the three methods to show them in effect side-by-side.
+This spreadsheet compares how an initial investment grows using simple, compound and continuous interest. It calculates the final investment values, the effective annual interest rate and displays a line graph too comparing the three methods to show them in effect side-by-side.
 
 ### How to use the spreadsheet
 
@@ -601,6 +618,8 @@ The light-blue cells are the inputs that can be changed:
 Changing these inputs automatically updates the relevant calculations and the final investment values for different types of interest rates.
 
 ### Understanding the results
+
+Below I have listed the cells in Excel to show what each component does: 
 
 - **F6–F8:** Show the final investment values for simple, compound and continuous interest.
 - **F9:** Shows the effective annual interest rate.
