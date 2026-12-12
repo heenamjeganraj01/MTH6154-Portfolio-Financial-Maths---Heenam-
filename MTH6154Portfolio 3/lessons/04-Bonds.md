@@ -723,6 +723,16 @@ This means an annual forward interest rate of approximately 8.9%, rounded to 1dp
 
 [Download the Week 4 Bond Price and Yield Calculator](../../spreadsheets/04-Bonds.xlsx)
 
+### What the Spreadsheet Does 
+
+This spreadsheet models a real-life scenario to explain how bonds work. In this scenario, a company borrows **£1,000** from an investor by selling a bond. The investor receives **5%** interest (which is £50) each year for 4 years. After 4 years, the company has to pay back the original amount it borrowed (£1,000). 
+
+The spreadsheet can help the student calculate the **bond price** (how much the bond is worth during today's time) and **yield to maturity** (the return the investor would earn if they bought the bond at its current price and held it until the full amount was repaid). The student can also see how changing interest rates affect the bond's price. 
 
 
+## How To Use Spreadsheet 
+
+I highlighted the cells in **light blue**, which can be edited by the student: 
+
+-**C6 Face Value:** 
 
