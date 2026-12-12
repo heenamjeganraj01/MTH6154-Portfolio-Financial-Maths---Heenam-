@@ -18,3 +18,5 @@ module MTH6154 Financial Mathematics I.
 
 - Wanted to align my calculations and AI told me to use $$ instead of just $ to allow calculations to form on a separate line.
 -  Wanted to know the command to list times of when payments occur.
+-  Needed some help to write complicated formulas in Markdown - researched what commands to use to write formulas a certain way i.e (some formulas required arrows to show what they simplify to).
+  
