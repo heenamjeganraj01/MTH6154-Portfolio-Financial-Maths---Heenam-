@@ -938,3 +938,23 @@ The spreadsheets allow you to model a real-life scenario. A company needs to pay
 
 By using this spreadsheet, the student can calculate the **present value (PV)**, **duration**, and **convexity** of the investments and the future payment. Then, the spreadsheet checks whether these investments can protect the company and still cover the cost against small changes in the interest rates. 
 
+### How to use the Spreadsheet 
+
+The cells highlighted in **light blue** are the cells the student can edit:
+
+
+- **C6 – Annual Interest Rate (%):** You can change the interest rate to see how it affects present value of the future payments 
+- **C7 – Liability Amount (£):** You can change the future payment the company has to make (i.e originally it is £10,000) 
+- **C8 – Liability Due (Years):** You can change the liability due date
+- **C14:C20 – Asset Cash Flows (£):** You can change the value or amount of investment payments from years 1-7.
+
+
+### What the Results Mean 
+
+- **Asset Results:** Shows the value, duration and convexity of the company's investments
+- **Liability Results:** Shows the value, duration and convexity of the company's future payment.
+- **Immunisation Validation:** Checks if the investments can cover the future payment when interest rates fluctuate slightly.
+
+You can change the annual interest rates to observe how the present values of assets and liabilities change. 
+
+You can change the Year 3 investment payment and observe how the asset duration changes and check whether immunisation is still validated.  
