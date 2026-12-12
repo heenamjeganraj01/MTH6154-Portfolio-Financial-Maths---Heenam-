@@ -655,7 +655,11 @@ The light-blue cells are the inputs that can be changed:
 
 Changing these inputs automatically updates the relevant calculations and the final investment values for different types of interest rates. 
 
-They will also change the output displayed on the line graph.
+They will also change the output displayed on the line graph:
+- **Graph moves upwards**: The investment is worth more - happens when you increase the initial deposit or interest rate.
+- **Graph moves downwards**: The investment is worth less - happens when you decrease the initial deposit or interest rate.
+- **Line becomes steeper**: Investment grows faster, due to the interest rate increasing.
+- **Line becomes flatter**: Investment grows at a slower rate, because the interest rate has decreased. 
 
 ### Understanding the results
 
