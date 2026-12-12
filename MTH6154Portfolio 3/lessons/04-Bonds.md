@@ -730,7 +730,7 @@ This spreadsheet models a real-life scenario to explain how bonds work. In this 
 The spreadsheet can help the student calculate the **bond price** (how much the bond is worth during today's time) and **yield to maturity** (the return the investor would earn if they bought the bond at its current price and held it until the full amount was repaid). The student can also see how changing interest rates affect the bond's price. 
 
 
-## How To Use Spreadsheet 
+### How To Use Spreadsheet 
 
 I highlighted the cells in **light blue**, which can be edited by the student: 
 
@@ -740,7 +740,7 @@ I highlighted the cells in **light blue**, which can be edited by the student:
 - **C9 - Market Yield (%):** You change the interest rate which is used to calculate how much the bond is worth today.
 - **C24 - Market Bond Price (£):** You can change the price for the bond to find out how much return an investor could get.
 
-## What the Results Mean 
+### What the Results Mean 
 
 
 
