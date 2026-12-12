@@ -930,6 +930,7 @@ To conclude, first-order immunisation is achieved using **£71.2 million in futu
 
 ## Spreadsheet
 
-[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
-does, which cells to change and what to look at.
+[Download the Week 3 Immunisation Calculator](../../spreadsheets/03-Immunisation.xlsx)
+
+
 
