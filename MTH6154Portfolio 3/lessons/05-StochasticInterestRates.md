@@ -607,9 +607,32 @@ I highlighted the cells, that the student can change, in **light blue**:
 
 ### What The Results Mean 
 
+- **Random Interest Rate Example:** It shows how changing yearly interest rates can affect savings over t=5 (years).
+- **Simulator Table:** It shows a combination of 20 possible final savings amounts where each has different random interest rates.
+- **Average Final Savings:** It shows the average savings from all 20 simulations.
+- **Min and Max Savings:** It shows the highest and lowest possible savings amounts.
+- **Standard Deviation**: It shows the spread of the final savings (how much they vary).
+- **Fixed-Rate Comparison:** It shows the final savings amounts if the interest rate is fixed at **4%**. A useful comparison factor to interest rates that can change.
+- **Graph-Histogram:** It shows the amount of times different savings amounts appear. The tallest bar in the histogram represents the most common amounts that appear.
+
+### Spreadsheet Exercises 
 
 
+### Changing the Initial Savings
+1. You can change **C6** from **£2,500 to £5,000**.
+   - **Expected Result:** You will see the final savings increase.
 
+### Changing the Expected Interest Rate
+2. You can change **C7** from **4% to 8%**.
+   - **Expected Result:** You will see that the higher interest rate increases the final savings amount, as a higher interest rate means the amount grows faster.
+
+### Change the Uncertainty 
+3. You can change **C8** from **2% to 4%**.
+   - **Expected Result:** The final savings amount has a higher variance and becomes more spread out, therefore the bars from the **histogram** will be more spread out.
+
+
+  
+ 
 
 
 
