@@ -108,10 +108,12 @@ $$
 2P = Pe^{rT} \quad \Rightarrow \quad T = \frac{\ln 2}{r} \approx \frac{0.693}{r}
 $$
 
-by rearranging to solve $T$.
+where we can rearrange to solve $T$.
 
-The **Rule of 72** is a quick estimate: 
-$\[T\approx\frac{72}{R}\]$,
+The **Rule of 72** is a quick way to estimate how many years it takes for an investment to double, with compound interest: 
+$$
+\[T\approx\frac{72}{R}\]
+$$,
 where $R$ is the interest rate written as a percentage.
 
 ### Variable Interest Rates
@@ -120,42 +122,70 @@ Interest rates can change over time. The **instantaneous interest rate $r(t)$** 
 
 Let **$r(t)$** be the interest rate at time **$t$**, **$P(t)$** the balance at that time, and **$P(0)$** the starting balance at **time zero**. 
 
-Over a very short time interval $h$, the interest rate is approximately constant. Using $\(e^{r(t)h}\approx1+r(t)h\)$ we can calculate the amount of interest that occurs between time $t$ and $t+h$: 
+Over a very short time interval $h$, the interest rate is approximately constant. Using the formula: 
 
-$\[P(t+h)\approx P(t)e^{r(t)h}\approx P(t)(1+r(t)h)\]$
+$$
+\(e^{r(t)h}\approx1+r(t)h\)
+$$ 
+
+we can calculate the amount of interest that occurs between time $t$ and $t+h$: 
+
+$$
+\[P(t+h)\approx P(t)e^{r(t)h}\approx P(t)(1+r(t)h)\]
+$$
+
 This means that the balance is approximately the current balance plus the interest earned. As $h$ approaches zero:
 
-$\[\{P'(t)=P(t)r(t)}\]$
+$$
+\[\{P'(t)=P(t)r(t)}\]
+$$
 
 Here, $P'(t)$, means how quickly the balance changes over time. 
-To find the balance, we need to divide both sides of $\[\{P'(t)=P(t)r(t)}\]$
+To find the balance, we need to divide both sides of 
+
+$$
+\[\{P'(t)=P(t)r(t)}\]
+$$
+
 by $P(t)$ and **integrate** from time $0$ to time $t$ to calculate the total growth.
 
-$\frac{P'(t)}{P(t)}=r(t)\quad\Rightarrow\quad\ln P(t)-\ln P(0)=\int_0^t r(u)\ du$
+$$
+\frac{P'(t)}{P(t)}=r(t)\quad\Rightarrow\quad\ln P(t)-\ln P(0)=\int_0^t r(u)\ du
+$$
 
 The symbol $\int$ means integration, and $u$ represents time within the interval. We subtract $\ln P(0)$ because we are measuring growth from the **initial balance** to the balance at time $t$.
 
 Removing the logarithm using the exponential function $e^x$ gives:
 
-$P(t)=P(0)e^{\int_0^t r(u)\ du}$
+$$
+P(t)=P(0)e^{\int_0^t r(u)\ du}
+$$
 
 This formula calculates the future balance when interest rate is not constant. If the rate stays constant, $r(t) = r$, it simplifies to: 
 
-$P(t)=P(0)e^{rt}$
+$$
+P(t)=P(0)e^{rt}
+$$
 
 #### Yield Curve 
 
 The **yield curve**, written as $\bar r(t)$, gives the average **instantaneous rate** from time $0$ to time $t$: 
 
-$\bar r(t)=\frac{1}{t}\int_0^t r(u)\ du$
+$$
+\bar r(t)=\frac{1}{t}\int_0^t r(u)\ du
+$$
 
 Using this average rate, the balance becomes: 
 
-$P(t)=P(0)e^{t\bar r(t)}$
+$$
+P(t)=P(0)e^{t\bar r(t)}
+$$
 
 The effective **annual interest rate** for an investment lasting $T$ years is: 
 
-$r_{\mathrm{eff}}(T)=e^{\bar r(T)}-1$
+$$
+r_{\mathrm{eff}}(T)=e^{\bar r(T)}-1
+$$
 
 ### Inflation 
 
@@ -165,19 +195,27 @@ Let $r_{\mathrm{inf}}$ be the annual inflation rate, and  $r_a$ the ** real inte
 
 If the effective annual interest rate is $r$, the balance after one year is $P(1+r)$, but its purchasing power in today's money is: 
 
-$\frac{P(1+r)}{1+r_{\mathrm{inf}}}$
+$$
+\frac{P(1+r)}{1+r_{\mathrm{inf}}}
+$$
 
 Therefore, the real interest rate is: 
 
-$r_a=\frac{1+r}{1+r_{\mathrm{inf}}}-1=\frac{r-r_{\mathrm{inf}}}{1+r_{\mathrm{inf}}}$
+$$
+r_a=\frac{1+r}{1+r_{\mathrm{inf}}}-1=\frac{r-r_{\mathrm{inf}}}{1+r_{\mathrm{inf}}}
+$$
 
 If interest is compounded more than once a year, use the effective annual rate $r_{\mathrm{eff}}$ instead:
 
-$r_a=\frac{r_{\mathrm{eff}}-r_{\mathrm{inf}}}{1+r_{\mathrm{inf}}}$
+$$
+r_a=\frac{r_{\mathrm{eff}}-r_{\mathrm{inf}}}{1+r_{\mathrm{inf}}}
+$$
 
 When inflation is small, we can approximate it by:
 
-$r_a\approx r_{\mathrm{eff}}-r_{\mathrm{inf}}$
+$$
+r_a\approx r_{\mathrm{eff}}-r_{\mathrm{inf}}
+$$
 
 This shows that earning interest does not always mean gaining purchasing power, because inflation can reduce the real value of our savings over time.
 
