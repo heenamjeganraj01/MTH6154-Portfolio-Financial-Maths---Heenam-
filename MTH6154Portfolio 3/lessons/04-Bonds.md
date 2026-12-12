@@ -719,5 +719,10 @@ $$
 
 This means an annual forward interest rate of approximately 8.9%, rounded to 1dp, can be fixed today for a 2-year old investment starting in Year 1 and ending in Year 3.
 
+## Spreadsheet 
+
+[Download the Week 4 Bond Price and Yield Calculator](../../spreadsheets/04-Bonds.xlsx)
+
+
 
 
