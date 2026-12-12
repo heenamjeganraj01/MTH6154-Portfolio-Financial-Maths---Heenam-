@@ -112,9 +112,11 @@ $$
 where we can rearrange to solve $T$.
 
 The **Rule of 72** is a quick way to estimate how many years it takes for an investment to double, with compound interest: 
+
 $$
 \[T\approx\frac{72}{R}\]
-$$,
+$$
+
 where $R$ is the interest rate written as a percentage.
 
 ### Variable Interest Rates
