@@ -732,5 +732,41 @@ If the interest rate increases, the monthly instalment will also increase becaus
 
 ## Spreadsheet
 
-[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
-does, which cells to change and what to look at.
+[Download Week 2 Investment Project Calculator](../../spreadsheets/02-PresentValue.xlsx)
+
+### What the spreadsheet does 
+
+This spreadsheet explores how future payments are valued during today's time, using the idea of Present Value. It compares the costs and the expected income of a dance studio refurbishment project, using NPV (Net Present Value) and IRR (Internal Rate of Return). 
+
+The spreadsheet also shows how different discount factors can affect the NPV of the investment. 
+
+### How to use Spreadsheet 
+
+The student can change the cells highlighted in light blue to explore different investment scenarios: 
+- **C6 – Annual Discount Rate (%):** You can change the rate that is used to discount future payments.
+- **C7 – Initial Investment (£):** You can change the starting cost of the project.
+- **C8 – Project Name:** You can change the name of the investment i.e Airport Refurbishment.
+- **C14:C17 – Future Cash Flows (£):** You can change the expected amount received from the investment in t=1 to t=4 (years).
+
+The calculations automatically update as well as the scatter graph. 
+
+### What the Results Mean
+
+- **Net Present Value (H6):** It shows the total present value of the future payments minus the initial cost. A positive NPV means the project is financially worth investing at the specific discount rate.
+- **Internal Rate of Return (H7):** It shows the discount rate at which the NPV equals zero.
+- **Investment Decision:** It shows whether the investment should be accepted or rejected i.e based on the calculations if it’s worth investing in.
+- **Goal-Seek Function:** A function in Excel that finds the discount rate that makes NPV = 0. 
+
+
+### What the Graph Means 
+
+The graph shows us how the NPV changes at different discount rates. The discount rates are from 0% and 16%. 
+
+As the discount rate increases, the present value of future payments decreases, which causes the NPV to fall. 
+
+The point where NPV = 0, is the IRR. 
+
+The student can experiment with my spreadsheet by changing the value of the initial investment and future cash flows, and observe how the graph and outputs fluctuate. 
+
+**Remark:** The goal-seek function (H9) doesn't update automatically and has to be run again after changing investment values. 
+
