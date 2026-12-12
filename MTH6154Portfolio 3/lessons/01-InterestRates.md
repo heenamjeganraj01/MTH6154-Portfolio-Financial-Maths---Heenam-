@@ -642,7 +642,7 @@ $$
 
 ### What the spreadsheet does
 
-This spreadsheet compares how an initial investment grows using simple, compound and continuous interest. It calculates the final investment values, the effective annual interest rate and displays a line graph too comparing the three methods to show them in effect side-by-side.
+This spreadsheet compares how an initial investment grows using simple, compound and continuous interest. It calculates the final investment values, the effective annual interest rate and displays a line graph too comparing the three methods of interest to show them in effect side-by-side, where you are able to see how they act on your amount.
 
 ### How to use the spreadsheet
 
@@ -661,8 +661,8 @@ Below I have listed the cells in Excel to show what each component does:
 
 - **F6–F8:** Show the final investment values for simple, compound and continuous interest.
 - **F9:** Shows the effective annual interest rate.
-- **Line chart:** Compares investment growth from Year 0 to Year 10.
+- **Line chart:** Compares investment growth from t=0 to t= 10.
 
-Simple interest grows more slowly because interest is only earned on the initial deposit. Compound interest grows faster because interest is also earned on previous interest. Continuous interest gives a slightly higher value because compounding happens continuously.
+Simple interest grows more slowly because you only earn interest on your starting money. Compound interest grows faster as you earn interest on both your starting money and past interest. Continuous interest grows slightly faster as interest is added constantly to your amount. 
 
-The compound and continuous interest lines overlap because their values are very similar and they show the same results. 
+The compound and continuous interest lines, in the line graph, overlap because their values are very similar and they show the same results. 
