@@ -201,7 +201,7 @@ For positive future payments, this equation has a unique solution with $r>-1$.
 The **IRR** is extremely useful as it helps people judge whether an investment is worthwhile or not. If its IRR is higher than the available market interest rate, the investment may offer a better rate of return. If the IRR is lower, investing elsewhere may be a better option. 
 
 
-## My Example: Saving for a New Laptop
+## My Example: Starting A Bicycle Repair Business 
 
 ### Question
 
@@ -563,13 +563,13 @@ $$
 x = (1+r)^2
 $$
 
-Since \((1+r)^4=x^2\), the equation then becomes: 
+Since $(1+r)^4=x^2$, the equation then becomes: 
 
 $$
 1000 = \frac{500}{x} + \frac{750}{x^2}
 $$
 
-We then multiply both sides by \(x^2\), to get:
+We then multiply both sides by $x^2$, to get:
 
 $$
 1000x^2 = 500x + 750
