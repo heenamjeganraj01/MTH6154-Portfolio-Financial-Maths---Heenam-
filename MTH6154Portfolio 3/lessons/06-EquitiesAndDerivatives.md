@@ -313,7 +313,7 @@ An **European Call** option gives the holder a **right**, but they are not force
 
 - The holder can choose whether or not to go ahead with the option.
 - The option can only be carried out on the expiry date.
-- The buyer usually pays **premium** for this right.
+- The holder usually pays **premium** for this right.
 
 
 ### Question 3: American Put Option
