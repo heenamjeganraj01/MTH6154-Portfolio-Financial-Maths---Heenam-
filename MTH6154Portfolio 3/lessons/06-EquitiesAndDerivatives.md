@@ -269,8 +269,16 @@ We can see the seller gains **£11.62** as they can sell the shares for £81.62 
 
 #### Step 4: Calculate Question 4 (Forward Contract Payoff Diagram)
 
-I generated the payoff diagram on Excel, which can be accessed by the link below:
+I generated the payoff diagram on Excel, which shows how the buyer's and seller's gains or losses change as the share price changes at expiry. 
+
 
 ![Forward Contract Payoff Diagram](../images/06-ForwardContractPayoff.png)
+
+#### Payoff Diagram Clarification 
+
+- **long forward**: Line slopes upwards as the buyer benefits when share prices rise.
+- **short forward*: Line slopes downwards as the seller benefits when share prices fall.
+
+When both lines **cross** at **£81.62**, neither makes a gain or loss. 
 
 
