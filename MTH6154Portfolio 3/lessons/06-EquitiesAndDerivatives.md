@@ -23,7 +23,7 @@ $$
 Here, $R_1,\ldots,R_n$ represent the yearly interest rates, and $S_n$ represents the total growth factor after $n$ years. 
 
 
-If the yearly growth factors are **independent**, and also have the **same-log** distribution, we can say the following: 
+If the yearly growth factors are **independent**, and also have the **same-log normal** distribution, we can say the following: 
 
 $$
 \ln(S_n) \sim N(n\mu,n\sigma^2)
@@ -145,9 +145,9 @@ Suppose the same shares cost:
 - £100 in Market A
 - £110 in Market B
 
-An investor here, could buy it for a lower price: £100 and sell it for a higher price: £110, and make a guaranteed **£10** profit. This is called **arbitrage**. The **no-arbitrage principal** states that opportunities like this cannot take place, which leads us to: **Put-call principal**. 
+An investor here, could buy it for a lower price: £100 and sell it for a higher price: £110, and make a guaranteed **£10** profit. This is called **arbitrage**. The **no-arbitrage principal** states that opportunities like this cannot take place, which leads us to: **Put-Call Parity principal**. 
 
-**Put-call principal** means two investment combinations that give the same final value must be **priced the same** today. Otherwise, investors can make an **arbitrage profit** like we saw in the example earlier. 
+**Put-call parity** means two investment combinations that give the same final value must be **priced the same** today. Otherwise, investors can make an **arbitrage profit** like we saw in the example earlier. 
 
 It is given by the formula: 
 
@@ -321,7 +321,7 @@ An **European Call** option gives the holder a **right**, but they are not force
 An **American Put Option** gives the holder the **right**, but they are not forced to, **sell** an asset at a fixed **strike price** at expiry date **$T$**. It has the following attributes: 
 
 - The seller can choose whether or not to go ahead with the option.
-- The option can only be carried out on the expiry date.
+- The option can only be carried out at any time up to and including the expiry date.
 - The holder usually pays premium for this right.
 
 
@@ -457,8 +457,8 @@ I have highlighted the cells students can change in **light blue**:
 - **B6:Interest Rate** - It changes the forward price and forward payoffs.
 - **B7: Time to Maturity** - It changes the fair forward price.
 - **B8: Strike Price** - It changes the call and put options payoffs (and their graph).
-- **B9: Call Premium** - It changes the call option payoff.
-- **B10: Put Premium** - It changes the put option payoff.
+- **B9: Call Premium** - It changes the call option profit.
+- **B10: Put Premium** - It changes the put option profit.
 - **B11:Predicted Future Share Price** - It updates the Scenario Calc to compare payoffs and profits of all three contracts.
 
 ### What Results Mean 
