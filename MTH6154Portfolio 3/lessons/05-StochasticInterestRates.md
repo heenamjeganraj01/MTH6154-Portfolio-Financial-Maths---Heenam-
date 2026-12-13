@@ -300,7 +300,7 @@ $$
 To get approximately: 
 
 $$
-\approx 5,844.67
+\approx 5836.55
 $$
 
 **Step 3: Finish Calculating Question 2. (Standard Deviation):**
@@ -312,13 +312,13 @@ SD(PS_3) = \sqrt{Var(PS_3)}
 $$
 
 $$
-= \sqrt{5844.67}
+= \sqrt{5836.55}
 $$
 
 To get approximately: 
 
 $$
-\approx £76.45
+\approx £76.40
 $$
 
 **Step 4: Calculate Question 3. (What do the results mean?)**
@@ -516,7 +516,7 @@ $$
 0.0335=3.35\%
 $$
 
-Therefore, the expected annual interest rate is **$3.5%$**. 
+Therefore, the expected annual interest rate is **$3.35%$**. 
 
 **Calculate Question 2. (the growth factor)**
 
