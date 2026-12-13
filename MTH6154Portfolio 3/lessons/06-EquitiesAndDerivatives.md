@@ -444,4 +444,29 @@ The annual continuously compounded interest rate is **7.62%** to 2dp - assuming 
 
 [Open Week 6 Interactive Spreadsheet](../spreadsheets/06-EquitiesAndDerivatives.xlsx)
 
-  
+### What the Spreadsheet Does 
+
+The spreadsheet models and shows how forward contracts, call options, and put options work. It calculates their payoffs and profits and uses graphs to show how they change alongside share prices. 
+
+
+### How to Use Spreadsheet 
+
+I have highlighted the cells students can change in **light blue**: 
+
+- **B5: Current Share Price** - It changes the fair forward price.
+- **B6:Interest Rate** - It changes the forward price and forward payoffs.
+- **B7: Time to Maturity** - It changes the fair forward price.
+- **B8: Strike Price** - It changes the call and put options payoffs (and their graph).
+- **B9: Call Premium** - It changes the call option payoff.
+- **B10: Put Premium** - It changes the put option payoff.
+- **B11:Predicted Future Share Price** - It updates the Scenario Calc to compare payoffs and profits of all three contracts.
+
+### What Results Mean 
+
+- **Forward Contract Graph:** The upward line of the graph shows the buyer gains money when the future share price rises above **£81.62**. The downwards line shows that the seller gains when the share price falls below **£81.62**. When both lines meet neither suffers from gain or loss.
+- **Call Option graph:** A call option lets you buy a share at a fixed price (£80). If the share price rises above £80, the payoff increases because you can buy the share for less than its market value. Below £80, the payoff is zero.
+- **Put Option Graph:** A put option lets you sell also at a fixed price (£80). If the share prices fall below £80, the payoff increases because you can sell for more than £80 (a higher price than market value). Above £80, the payoff is zero.
+- **Profit Columns**: The spreadsheet subtracts the option premium from the payoff to show the profit or loss.
+- **Scenario Calc:** Compares the three contracts using the predicted future share price at the start of the spreadsheet. 
+
+
