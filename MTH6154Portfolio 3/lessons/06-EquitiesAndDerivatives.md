@@ -72,3 +72,96 @@ where $S(T)$ is the share price at expiry.
 **insert diagram**
 
 
+### Options 
+
+**Definition:** An **option** gives the buyer the right, but not an obligation, to buy or sell an asset at an agreed price. 
+
+Below, are some key definitions of concepts that are important to understand for **Options**: 
+
+- **Call**: Means the right to buy.
+- **Put**: Means the right to sell.
+- **Strike Price ($K$):** Means the agreed buying or selling price.
+- **Premium**: Means the amount paid upfront to buy an option, even if the option is never used.
+- **Expiry**: Means the date when the option ends.
+- **European**: Can only be used at expiry.
+- **American**: Can be used any time up to expiry.
+
+
+#### Call Option 
+
+A **call option** is useful when the investor expects the share price to rise. This means the buyer benefits only if the market price > strike price. It is given by the formula: 
+
+$$
+\text{Call Payoff} = \max(S(T)-K,0)
+$$
+
+which means you subtract the **strike price from the final share** price, but if the answer is negative you use **0**. 
+
+**inseert call diagram** 
+
+#### Put Option 
+
+A **put option** is useful when the investor expects the share price to fall. This allows the buyer to sell at the agreed **strike price** even when the market price is lower. It is given by the formula:
+
+$$
+\text{Put Payoff} = \max(K-S(T),0)
+$$
+
+which means you subtract the **final share price from the strike price**, but if the answer is negative, you use **0**. 
+
+**insert put payoff here**
+
+
+#### Difference Between Payoff and Profit 
+
+**Payoff** is the amount received at **expiry**. However, **profit** is the payoff minus the **premium** (which is the cost of buying the option). 
+
+If we ignore any interest on premium, we get: 
+
+$$
+\text{Call Profit} = \text{Call Payoff} - c
+$$
+
+$$
+\text{Put Profit} = \text{Put Payoff} - p
+$$
+
+where, $c$ and $p$ are the **call and put premiums**. 
+
+**Remark:** An option can have a positive payoff but still make a loss if the payoff is smaller than its premium. 
+
+### Model-Independent Pricing 
+
+#### No Arbitrage Principal 
+
+The **no arbitrage principal** means that investors should not be able to make any guaranteed profits without risk or investing money. 
+
+For example: 
+
+Suppose the same shares cost: 
+- £100 in Market A
+- £110 in Market B
+
+An investor here, could buy it for a lower price: £100 and sell it for a higher price: £110, and make a guaranteed **£10** profit. This is called **arbitrage**. The **no-arbitrage principal** states that opportunities like this cannot take place, which leads us to: **Put-call principal**. 
+
+**Put-call principal** means two investment combinations that give the same final value must be **priced the same** today. Otherwise, investors can make an **arbitrage profit** like we saw in the example earlier. 
+
+It is given by the formula: 
+
+$$
+P + S(0) = C + K D(T)
+$$
+
+where: 
+- $P$: Means today's put price.
+- $C$: Means today's call price.
+- $S(0)$: Means today's share price.
+- $K$: Means strike price.
+- $D(T)$: Means discount factor to expiry.
+
+  The two sides of the equation above must give the same value at expiry, otherwise the **no arbitrage principal** will be contradicted.
+
+  
+
+
+
