@@ -398,7 +398,7 @@ This means that investing for 3 years at one spot rate gives the same final amou
 
 The university would receive **£4,109.84**, rounded to 2dp after 3 years under either option assuming all the conditions are met. 
 
-#Solved Exercise 
+# Solved Exercise 
 
 ## Exercise 1 - Cash-flow stream of a bond 
 
