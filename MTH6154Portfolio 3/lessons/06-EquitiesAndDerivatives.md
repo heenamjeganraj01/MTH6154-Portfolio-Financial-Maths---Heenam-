@@ -285,3 +285,119 @@ I generated the payoff diagram on Excel, which shows how the buyer's and seller'
 When both lines **cross** at **£81.62**, neither makes a gain or loss. 
 
 
+# Solved Exercises 
+
+## Exercise 4 - Put-Call Parity 
+
+### Question
+
+Suppose a stock is currently trading at £12. European call and put options on this stock have a maturity of $T=10$ years and a strike price of $K=£30$.
+
+The current call option price is £12.50, while the put option price is £14.50.
+
+Assuming interest is continuously compounded, use put-call parity to calculate the annual interest rate.
+
+### Step 1: List out all key information form question
+
+- $S(0)=£12$: Current stock price
+- $K=£30$: Strike price
+- $C=£12.50$: Call option price
+- $P=£14.50$: Put option price
+- $T=10$: Time to maturity in years
+- $r$: Unknown annual interest rate
+
+### Step 2: Put-Call Parity 
+
+For European options, where we assume there are no dividends, the put-clarity states:
+
+$$
+P+S(0)=C+Ke^{-rT}
+$$
+
+where, $e^{-rT}$ represents the discount factor used to calculate the present value of strike price in the future. 
+
+### Step 3 - Substituting Values into Equation 
+
+We the substitute the values given from our question into the equation above:
+
+$$
+14.5+12=12.5+30e^{-10r}
+$$
+
+We then simplify:
+
+$$
+26.5=12.5+30e^{-10r}
+$$
+
+We then subtract $12.5$ from both sides:
+
+$$
+26.5-12.5=30e^{-10r}
+$$
+
+To get:
+
+$$
+14=30e^{-10r}
+$$
+
+### Step 4: Rearrange the Equation
+
+We then divide both sides by $30$:
+
+$$
+e^{-10r}=\frac{14}{30}
+$$
+
+$$
+e^{-10r}=\frac{7}{15}
+$$
+
+$$
+e^{-10r}\approx0.4667
+$$
+
+### Step 5: Take Natural Logarithms
+
+Since $r$ is in the exponent, we must take the natural logarithm of both sides:
+
+$$
+\ln(e^{-10r})=\ln\left(\frac{7}{15}\right)
+$$
+
+We useL: $\ln(e^x)=x$:
+
+$$
+-10r=\ln\left(\frac{7}{15}\right)
+$$
+
+$$
+-10r\approx-0.76214
+$$
+
+### Step 6: Calculate the Interest Rate
+
+We then divide both sides by $-10$:
+
+$$
+r=\frac{-0.76214}{-10}
+$$
+
+$$
+r\approx0.076214
+$$
+
+We then convert to a percentage:
+
+$$
+r=0.076214\times100
+$$
+
+$$
+r\approx7.62\%
+$$
+
+### Conclusion 
+
+The annual continuously compounded interest rate is **7.62** to 2dp - assuming no dividends. 
