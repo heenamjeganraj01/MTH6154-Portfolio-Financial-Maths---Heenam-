@@ -13,13 +13,13 @@ For example, a company may receive money from investing, like **assets**. Howeve
 
 The **present value (PV)** tells us how much future payments are worth today.
 
-Let $C_i$ be the payment received at time $t_i$, and $r$ the continuously compounded interest rate. Then:
+Let $C_i$ be the present value of the payment received at time $t_i$, and $r$ the continuously compounded interest rate. Then:
 
 $$
 V(r)=\sum_{i=1}^{n}C_i e^{-rt_i}
 $$
 
-Here, $e^{-rt_i}$ is the discount factor, $V(r)$ is the total present value of all future payments, $C_i e^{-rt_i}$ is the payment received at time $t$, and $n$ is the total number of future payments.
+Here, $e^{-rt_i}$ is the discount factor, $V(r)$ is the total present value of all future payments,  and $n$ is the total number of future payments.
 
 **Important Fact:** When interest rates increase, the present value of positive future payments decreases.
 
@@ -518,7 +518,7 @@ PV = 923.12 + 443.46
 $$
 
 $$
-{PV \approx \text{£}1,370}
+{PV \text{£}1366.58}
 $$
 
 ### Step 2: Calculate Duration
@@ -608,7 +608,7 @@ PV = 1330.38 + 1278.22
 $$
 
 $$
-{PV \approx \text{£}2,610}
+{PV  \text{£}2,608.60}
 $$
 
 ### Step 2: Calculate Duration
