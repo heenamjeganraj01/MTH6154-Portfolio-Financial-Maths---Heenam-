@@ -608,7 +608,7 @@ PV = 1330.38 + 1278.22
 $$
 
 $$
-{PV  \text{£}2,608.60}
+{PV = \text{£}2,608.60}
 $$
 
 ### Step 2: Calculate Duration
