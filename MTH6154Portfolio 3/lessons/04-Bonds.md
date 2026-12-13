@@ -631,7 +631,7 @@ $$
 
 ### Step 1: Identify key information from the question 
 
-The forward rate (denoted as $\(f_{1,3}\)$) is the annual interest rate fixed today for the investment that: 
+The forward rate (denoted as $f_{1,3}$ is the annual interest rate fixed today for the investment that: 
 
 - Starts in Year 1
 - Ends in Year 3
