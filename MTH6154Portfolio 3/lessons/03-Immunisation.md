@@ -19,8 +19,7 @@ $$
 V(r)=\sum_{i=1}^{n}C_i e^{-rt_i}
 $$
 
-Here, $e^{-rt_i}$ is the discount factor. 
-Here, $n$ is the total number of future payments.
+Here, $e^{-rt_i}$ is the discount factor, $V(r)$ is the total present value of all future payments, $C_i e^{-rt_i}$ is the payment received at time $t$, and $n$ is the total number of future payments.
 
 **Important Fact:** When interest rates increase, the present value of positive future payments decreases.
 
