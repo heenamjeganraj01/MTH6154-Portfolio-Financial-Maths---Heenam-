@@ -292,7 +292,7 @@ $$
 Queen Mary's k-pop dance society has saved **£3,500** to fund a large dance competition in 3 years. The society wants to invest this money to pay for the competition and is considering two options:
 
 - **Option 1:** Invest for **3** years at a spot rate of **5.5%** per year.
--  **Option 2:** Invest for *2** years at a spot rate of **4.2%**, then reinvest for one more year at a **forward rate** agreed today.
+-  **Option 2:** Invest for **2** years at a spot rate of **4.2%**, then reinvest for one more year at a **forward rate** agreed today.
 
 Calculate the **forward rate** for Year 3 and check whether both options give the **same final amount**. 
 
@@ -717,7 +717,7 @@ $$
 f_{1,3} = 8.9\%
 $$
 
-This means an annual forward interest rate of approximately 8.9%, rounded to 1dp, can be fixed today for a 2-year old investment starting in Year 1 and ending in Year 3.
+This means an annual forward interest rate of approximately 8.9%, rounded to 1dp, can be fixed today for a 2-year investment starting in Year 1 and ending in Year 3.
 
 ## Spreadsheet 
 
