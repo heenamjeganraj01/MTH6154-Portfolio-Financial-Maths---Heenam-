@@ -439,3 +439,9 @@ $$
 ### Conclusion 
 
 The annual continuously compounded interest rate is **7.62%** to 2dp - assuming no dividends. 
+
+## Spreadsheet 
+
+[Open Week 6 Interactive Spreadsheet](../spreadsheets/06-EquitiesAndDerivatives.xlsx)
+
+  
