@@ -400,4 +400,4 @@ $$
 
 ### Conclusion 
 
-The annual continuously compounded interest rate is **7.62** to 2dp - assuming no dividends. 
+The annual continuously compounded interest rate is **7.62%** to 2dp - assuming no dividends. 
