@@ -165,7 +165,7 @@ Where:
 - $s_T$ = effective annual spot rate.
 - $T$ = time until payment in years.
 
-For a *zero-coupon** that pays for example: £1 at maturity, its price today equals the **discount factor D(T)**. Therefore, zero-coupon prices can be used to calculate the spot rate. 
+For a **zero-coupon** that pays for example: £1 at maturity, its price today equals the **discount factor D(T)**. Therefore, zero-coupon prices can be used to calculate the spot rate. 
 
 For a bond that has payments at different times, we can calculate it using: 
 
