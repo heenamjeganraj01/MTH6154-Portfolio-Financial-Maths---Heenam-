@@ -287,6 +287,31 @@ When both lines **cross** at **£81.62**, neither makes a gain or loss.
 
 # Solved Exercises 
 
+## Exercise 1 - Definitions 
+
+### Question
+
+Briefly explain what is meant by:
+
+1. A forward contract.
+2. A European call option.
+3. 3. An American put option.
+
+
+### Question 1: Forward Contract 
+
+A **forward contract** is an agreement between two people to buy or sell an asset at a fixed price in the future. It has the following attributes: 
+
+- The price $F$ is agreed today.
+- The actual buying and selling takes place at a later date.
+- No money is usually exchanged when the contract is first agreed on.
+- It is an agreement between two parties so they both have to complete the transaction.
+
+### Question 2: European Call Option 
+
+
+
+
 ## Exercise 4 - Put-Call Parity 
 
 ### Question
