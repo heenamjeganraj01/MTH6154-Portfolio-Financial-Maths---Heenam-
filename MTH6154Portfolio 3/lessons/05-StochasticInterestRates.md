@@ -587,7 +587,7 @@ The values are close but not the same.
 
 ## Spreadsheet 
 
-[Download the Week 5 Stochastic Interest Rate Simulator](../../spreadsheets/05-StochasticInterestRates.xlsx)
+[Open Week 5 Spreadsheet](../spreadsheets/05-StochasticRates.xlsx)
 
 ### What The Spreadsheet Does 
 
