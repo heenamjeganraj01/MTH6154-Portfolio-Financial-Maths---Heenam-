@@ -603,9 +603,9 @@ $$
 x = -0.651388 \quad \text{or} \quad x = 1.151388
 $$
 
-Since \(x=(1+r)^2>0\), we reject the negative solution. 
+Since $x=(1+r)^2>0$, we reject the negative solution. 
 
-** Step 4: Calculate the IRR**
+**Step 4: Calculate the IRR**
 
 The last step is to calculate the IRR. We substitute the positive value into \(x=(1+r)^2\) to get: 
 
@@ -655,7 +655,7 @@ P = Equal Monthly payments (£)
 
 We need to find the fixed monthly payment \(P\) that repays the £12,000 loan, including interest.
 
-** Step 1: Calculate the monthly discount factor**
+**Step 1: Calculate the monthly discount factor**
 
 The annual interest rate is 6%, compounded monthly. Therefore, the monthly interest rate is:
 
@@ -671,7 +671,7 @@ $$
 
 **Step 2: Calculate Present Value**
 
-Let \(P\) represent the equal monthly instalment.
+Let $P$ represent the equal monthly instalment.
 
 Since there are 36 payments, we discount each payment to find out their value today. Their total present value must equal the original loan:
 
@@ -683,7 +683,7 @@ Where each power, represents how many months into the future the payment is made
 
 **Step 3: Apply the Geometric Series Formula**
 
-The repayments form a geometric series because each payment is discounted by the same factor \(\beta\).
+The repayments form a geometric series because each payment is discounted by the same factor $beta$.
 
 Using the geometric sum formula:
 
@@ -698,7 +698,7 @@ $$
 12,000 = P\frac{\beta-\beta^{37}}{1-\beta}
 $$
 
-Substituting \(\beta = 1/1.005\) and simplifying:
+Substituting $beta = 1/1.005$ and simplifying:
 
 $$
 12,000 = P\frac{1-1.005^{-36}}{0.005}
@@ -706,7 +706,7 @@ $$
 
 **Step 4: Rearranging the Equation to make P the subject**
 
-Rearrange the equation to make \(P\) the subject:
+Rearrange the equation to make $P$ the subject:
 
 $$
 P = \frac{12,000 \times 0.005}{1-1.005^{-36}}
@@ -724,8 +724,7 @@ $$
 
 **Conclusion**: The monthly instalment is approximately **£365.06**, rounded to 2dp. This amount is paid every month for 36 months to repay the £12,000 loan, including interest.
 
-###
-What happens if the interest rate increases? 
+### What happens if the interest rate increases? 
 
 If the interest rate increases, the monthly instalment will also increase because the value of borrowing becomes more expensive. 
 
