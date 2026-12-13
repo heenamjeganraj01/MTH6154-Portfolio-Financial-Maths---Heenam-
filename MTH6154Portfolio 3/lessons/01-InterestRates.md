@@ -323,14 +323,15 @@ $P(T)=P(1+r)^T$
 
 Substituting $P=700$, $r=0.03$ and $T=3$:
 
-$
+
+$$
 \begin{aligned}
-P(3)&=700(1+0.03)^3\\
-&=700(1.03)^3\\
-&=764.91\\
-&\approx765
+P(3) &= 700(1+0.03)^3 \\
+     &= 700(1.03)^3 \\
+     &= 764.91 \\
+     &\approx 765
 \end{aligned}
-$
+$$
 
 Therefore, the balance is approximately **£765**.
 
@@ -344,7 +345,7 @@ $$
 P(T)=P\left(1+\frac{r}{n}\right)^{nT}
 $$
 
-Substituting the values:
+We then substitute the values:
 
 $$
 \begin{aligned}
