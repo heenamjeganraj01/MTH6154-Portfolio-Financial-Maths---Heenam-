@@ -4,7 +4,7 @@
 
 ## Summary
 
-#### The Time value of money
+#### The Time Value of Money
 
 Money has a different value depending on when we receive it.
 For example, £5,000 received today can be worth more than £15,000 received next year because we can put it in a bank and earn interest.
