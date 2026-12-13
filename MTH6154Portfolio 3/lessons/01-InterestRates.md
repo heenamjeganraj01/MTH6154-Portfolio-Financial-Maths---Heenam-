@@ -640,7 +640,8 @@ $$
 
 ## Spreadsheet
 
-[Download Week 1 Interest Rate Calculator](../../spreadsheets/01-InterestRates.xlsx)
+[Open Week 1 Spreadsheet](../spreadsheets/01-InterestRates.xlsx)
+
 
 
 ### What the spreadsheet does
