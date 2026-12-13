@@ -732,7 +732,7 @@ If the interest rate increases, the monthly instalment will also increase becaus
 
 ## Spreadsheet
 
-[Download Week 2 Investment Project Calculator](../../spreadsheets/02-PresentValue.xlsx)
+[Open Week 2 Spreadsheet](../spreadsheets/02-PresentValue.xlsx)
 
 ### What the spreadsheet does 
 
