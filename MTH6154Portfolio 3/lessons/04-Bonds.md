@@ -560,7 +560,7 @@ $$
 V_1 = \frac{1}{1+s_1}
 $$
 
-We then substitute \(V_1 = 0.931\):
+We then substitute $V_1 = 0.931$:
 
 $$
 0.931 = \frac{1}{1+s_1}
@@ -584,7 +584,7 @@ $$
 s_1 \approx 0.0741
 $$
 
-### Step 4: We calculate the 3-year spot rate (denoted as: $\(s_3\))$:
+### Step 4: We calculate the 3-year spot rate (denoted as: $s_3$:
 
 We do the same, but for year 3 instead i.e use the same formula and variables to carry out the calculation: 
 
@@ -592,7 +592,7 @@ $$
 V_3 = \frac{1}{(1+s_3)^3}
 $$
 
-We then substitute \(V_3 = 0.785\):
+We then substitute $V_3 = 0.785$:
 
 $$
 0.785 = \frac{1}{(1+s_3)^3}
