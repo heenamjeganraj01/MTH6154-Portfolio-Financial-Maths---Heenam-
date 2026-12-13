@@ -162,6 +162,110 @@ where:
   The two sides of the equation above must give the same value at expiry, otherwise the **no arbitrage principal** will be contradicted.
 
   
+## My Own Example - Pricing Forward Contract for Bank of England Interest Rates
+
+### Question 
+
+Suppose an investor is considering a six-month forward contract to buy a share in a company that is British. 
+
+The share currently costs £80. Using a Bank of England Annual Interest Rate of **4.00%**, where you assume the interest rate is continuously compounded and the share pays no dividends. Calculate the following: 
+
+1. The fair forward price for the six-month contract.
+2. The long forward payoff if the share price rises to £90 at expiry.
+3. The short forward payoff if the share price falls to £70 at expiry.
+4. Draw a payoff diagram showing how the long and short forward payoffs change with the share price at expiry.
+
+**Source:** [Bank of England – November 2026 Monetary Policy Summary](https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026)
+
+** The interest rate is only quoted from the source, all other values are hypothetical.**
+
+### Step 1: We Calculate Question 1 (Fair Forward Price)
+
+Fair Forward Price is the price agreed today for buying the share in the future period (6 months): 
+
+From the information in the question, we can define the following variables: 
+
+- $S(0) = £80$: current share price
+- $r = 0.04$: annual interest rate (compounded continuously)
+- $T = 0.5$: time until expiry in years
+- $F$: fair forward price
+
+We can use the formula: 
+
+$$
+F = S(0)e^{rT}
+$$
+
+We then substitute:
+
+$$
+F = 80e^{0.04 \times 0.5}
+$$
+
+$$
+F = 80e^{0.02}
+$$
+
+To get:
+
+$$
+F = £81.62
+$$
+
+where the fair forward price is greater than £80 because the payment is not made until 6 months after. 
 
 
+### Step 2: Calculate Question 2 (Long Forward Payoff)
+
+A long forward payoff means the investor is agreeing to buy the share at the forward price of £81.62. 
+
+In the question, the share price rises to **£90** at expiry. We can therefore substitute the values and use: 
+
+
+$$
+\text{Long Payoff} = S(T) - F
+$$
+
+Here, $S(T)$ is the share price at expiry.
+
+We then substitute:
+
+$$
+= 90 - 81.62
+$$
+
+To get: 
+
+$$
+{\text{Long Payoff} = £8.38}
+$$
+
+We can see the buyer gains **£8.38** because they can buy the share for £81.62 when it’s sold at £90 in the market. 
+
+### Step 3: Calculate Question 3 (Short Forward Payoff) 
+
+A short forward payoff means the investor agrees to sell the share at the forward price of £81.62. 
+
+In the question, the share price has **fallen** to **£70** at expiry. We can use the formula: 
+
+$$
+\text{Short Payoff} = F - S(T)
+$$
+
+We then substitute:
+
+$$
+= 81.62 - 70
+$$
+
+To get: 
+
+$$
+{\text{Short Payoff} = £11.62}
+$$
+
+We can see the seller gains **£11.62** as they can sell the shares for £81.62 (a higher price) when it's bought at £70 in the market. 
+
+
+#### Step 4: Calculate Question 4 (Forward Contract Payoff Diagram)
 
