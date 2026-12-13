@@ -150,14 +150,14 @@ $$
 
 #### Annualised Rate of Return 
 
-The ** annualised rate of return ** gives a simple average return per year. 
+The **annualised rate of return** gives a simple average return per year. 
 If an investment lasts $T$ years:
 
 $$
 R_{\mathrm{ann}}=\frac{R}{T}
 $$
 
-However, this formula does not account for compound growth. A more accurate comparison uses the ••equivalent effective annual interest rate**, $r$: 
+However, this formula does not account for compound growth. A more accurate comparison uses the **equivalent effective annual interest rate**, $r$: 
 
 $$
 P(1+r)^T=P_{\mathrm{final}}
