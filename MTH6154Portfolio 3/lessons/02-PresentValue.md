@@ -26,6 +26,8 @@ $$
 
 Net Present Value (NPV) tells us whether an investment is worth making by comparing the **present value** of money received with money paid out. 
 
+It does this by subtracting the initial investment from the present value of future payments.
+
 On a cash-flow timeline, upward arrows represent money received, while downward means money gone out. 
 
 For an initial investment $P$ and future payments $a_i$ received at the end of year $i$ is: 
@@ -490,7 +492,7 @@ Therefore, the perpetuity is worth **£6,000 today**, given the interest rate is
 
 **Step 7: Solve Q6 - Calculate the deposit needed to fund future payments**
 
-The student wants to deposit enough money today to find payments of the following: 
+The student wants to deposit enough money today to fund payments of the following: 
 - **£1,200, £1,600 and £1,900**
 over the next three years.
 
