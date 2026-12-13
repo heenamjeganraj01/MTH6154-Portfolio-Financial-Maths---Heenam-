@@ -607,7 +607,7 @@ Since $x=(1+r)^2>0$, we reject the negative solution.
 
 **Step 4: Calculate the IRR**
 
-The last step is to calculate the IRR. We substitute the positive value into \(x=(1+r)^2\) to get: 
+The last step is to calculate the IRR. We substitute the positive value into $x=(1+r)^2$ to get: 
 
 $$
 (1+r)^2 = 1.151388
@@ -649,7 +649,7 @@ You buy a car using a loan of £12,000, which must be repaid in 36 equal monthly
 Time = Months (36 months)
 P = Equal Monthly payments (£)
 
-** Diagram Explanation: In this diagram, the down arrows represent the 36 monthly repayments that are withdrawn. The upwards arrow represents the loan being taken out to pay for the car (money coming into your bank account). 
+**Diagram Explanation:** In this diagram, the down arrows represent the 36 monthly repayments that are withdrawn. The upwards arrow represents the loan being taken out to pay for the car (money coming into your bank account). 
 
 ## Solution 
 
