@@ -930,7 +930,7 @@ To conclude, first-order immunisation is achieved by using **£71.2 million in f
 
 ## Spreadsheet
 
-[Download the Week 3 Immunisation Calculator](../../spreadsheets/03-Immunisation.xlsx)
+[Open Week 3 Spreadsheet](../spreadsheets/03-Immunisation.xlsx)
 
 ### What the Spreadsheet Does 
 
