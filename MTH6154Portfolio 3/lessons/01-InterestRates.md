@@ -208,7 +208,7 @@ $$
 r_a=\frac{1+r}{1+r_{\mathrm{inf}}}-1=\frac{r-r_{\mathrm{inf}}}{1+r_{\mathrm{inf}}}
 $$
 
-If interest is compounded more than once a year, use the effective annual rate $r_{\mathrm{eff}}$ instead:
+If interest is compounded more than once a year, we use the effective annual rate $r_{\mathrm{eff}}$ instead:
 
 $$
 r_a=\frac{r_{\mathrm{eff}}-r_{\mathrm{inf}}}{1+r_{\mathrm{inf}}}
