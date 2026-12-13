@@ -60,7 +60,7 @@ Again, this is different from calculating the doubling time using the average in
 
 ## Varying Interest Rate Model
 
-In this mode, the interest rate denoted as: $(R_i)$ can change every year. We also assume that the interest rates are **independent** and **identically distributed (i.i.d)**, which means that one year's rate does not affect another year's interest rate and each year's interest rates have the same possible values and same chance of happening. 
+In this mode, the interest rate denoted as: $R_i$ can change every year. We also assume that the interest rates are **independent** and **identically distributed (i.i.d)**, which means that one year's rate does not affect another year's interest rate and each year's interest rates have the same possible values and same chance of happening. 
 
 ## Growth of a Single Deposit
 
@@ -77,7 +77,7 @@ where:
 
 The symbol $\(\prod\)$ in the equation above means multiplying all the yearly growth factors together to get our final value of our investment: $\(PS_n\)$. 
 
-If every year's interest rate, denoted as,$\(\R_i\)$, has mean $\(\mu\)$ and variance 
+If every year's interest rate, denoted as,$R_i$, has mean $\(\mu\)$ and variance 
 $\(\sigma^2\)$, we can say the following:
 
 **Expected accumulated value:**
@@ -101,7 +101,7 @@ Where:
 - $PS_n$: The final investment value
 - $\(\mu\)$: Average yearly interest rate
 - $\(\sigma^2\)$: Variance of the yearly interest rates (how spread out the rates are from the expected value)
-- $m$: Number of years
+- $n$: Number of years
 - $Var(PS_n)$: How much the final investment value varies
 
 The higher the variance of the interest rates, the uncertainty of how much money we will have at the end of the investment increases. 
@@ -142,7 +142,7 @@ which measures uncertainty that builds up as we deposit money each year.
 
 ## Log-Normally Distributed Interest Rates
 
-**Log-Normal Distribution** is useful for showing a clear picture for investment growth because the growth factor $(1+R)$ is always greater than or equal to 0. 
+**Log-Normal Distribution** is useful for showing a clear picture for investment growth because the growth factor $(1+R)$ is always strictly greater than or equal to 0. 
 
 The variable $Y$ follows a log-normal distribution if its natural logarithm $lnY$ also follows a normal distribution: 
 
@@ -569,7 +569,7 @@ $$
 {1.034070}
 $$
 
-Therefore, we get an expected growth rate of **1.04** to 2dp. 
+Therefore, we get an expected growth factor of **1.04** to 2dp. 
 
 **Calculate Question 4. (Should the answers to Question 2&3 be equal?)**
 
@@ -610,7 +610,7 @@ I highlighted the cells, that the student can change, in **light blue**:
 - **Random Interest Rate Example:** It shows how changing yearly interest rates can affect savings over t=5 (years).
 - **Simulator Table:** It shows a combination of 20 possible final savings amounts where each has different random interest rates.
 - **Average Final Savings:** It shows the average savings from all 20 simulations.
-- **Min and Max Savings:** It shows the highest and lowest possible savings amounts.
+- **Min and Max Savings:** It shows the highest and lowest savings amounts.
 - **Standard Deviation**: It shows the spread of the final savings (how much they vary).
 - **Fixed-Rate Comparison:** It shows the final savings amounts if the interest rate is fixed at **4%**. A useful comparison factor to interest rates that can change.
 - **Graph-Histogram:** It shows the amount of times different savings amounts appear. The tallest bar in the histogram represents the most common amounts that appear.
