@@ -295,7 +295,7 @@ Briefly explain what is meant by:
 
 1. A forward contract.
 2. A European call option.
-3. 3. An American put option.
+3. An American put option.
 
 
 ### Question 1: Forward Contract 
@@ -309,7 +309,20 @@ A **forward contract** is an agreement between two people to buy or sell an asse
 
 ### Question 2: European Call Option 
 
+An **European Call** option gives the holder a **right**, but they are not forced to **buy** an asset at a **fixed strike price $K$**, only on the **expiry date $T$**. It has the following attributes: 
 
+- The holder can choose whether or not to go ahead with the option.
+- The option can only be carried out on the expiry date.
+- The buyer usually pays **premium** for this right.
+
+
+### Question 3: American Put Option
+
+An **American Put Option** gives the holder the **right**, but they are not forced to, **sell** an asset at a fixed **strike price** at expiry date **$T$**. It has the following attributes: 
+
+- The seller can choose whether or not to go ahead with the option.
+- The option can only be carried out on the expiry date.
+- The holder usually pays premium for this right.
 
 
 ## Exercise 4 - Put-Call Parity 
