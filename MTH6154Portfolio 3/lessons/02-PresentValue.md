@@ -698,7 +698,7 @@ $$
 12,000 = P\frac{\beta-\beta^{37}}{1-\beta}
 $$
 
-Substituting $beta = 1/1.005$ and simplifying:
+Substituting $\beta = 1/1.005$ and simplifying:
 
 $$
 12,000 = P\frac{1-1.005^{-36}}{0.005}
