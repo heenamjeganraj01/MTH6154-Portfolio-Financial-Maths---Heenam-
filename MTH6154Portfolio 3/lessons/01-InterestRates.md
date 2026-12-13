@@ -111,7 +111,7 @@ $$
 
 where we can rearrange to solve $T$.
 
-The **Rule of 72** is a quick way to estimate how many years it takes for an investment to double, with compound interest: 
+The **Rule of 72** is a quick way to estimate and approximate how many years it takes for an investment to double, with compound interest: 
 
 $$
 \[T\approx\frac{72}{R}\]
