@@ -69,7 +69,6 @@ $$
 
 where $S(T)$ is the share price at expiry. 
 
-**insert diagram**
 
 
 ### Options 
@@ -97,7 +96,9 @@ $$
 
 which means you subtract the **strike price from the final share** price, but if the answer is negative you use **0**. 
 
-**inseert call diagram** 
+I inserted a payoff diagram of a **call option payoff**:
+
+![Call Option Payoff Diagram](../images/06-CallOptionPayoff.png)
 
 #### Put Option 
 
@@ -109,7 +110,9 @@ $$
 
 which means you subtract the **final share price from the strike price**, but if the answer is negative, you use **0**. 
 
-**insert put payoff here**
+I inserted a payoff diagram of a **put option payoff**:
+
+![Put Option Payoff Diagram](../images/06-PutOptionPayoff.png)
 
 
 #### Difference Between Payoff and Profit 
