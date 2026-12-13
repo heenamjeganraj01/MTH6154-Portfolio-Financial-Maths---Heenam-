@@ -269,3 +269,8 @@ We can see the seller gains **£11.62** as they can sell the shares for £81.62 
 
 #### Step 4: Calculate Question 4 (Forward Contract Payoff Diagram)
 
+I generated the payoff diagram on Excel, which can be accessed by the link below:
+
+![Forward Contract Payoff Diagram](../images/06-ForwardContractPayoff.png)
+
+
