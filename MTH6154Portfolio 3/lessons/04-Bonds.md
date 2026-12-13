@@ -721,7 +721,7 @@ This means an annual forward interest rate of approximately 8.9%, rounded to 1dp
 
 ## Spreadsheet 
 
-[Download the Week 4 Bond Price and Yield Calculator](../../spreadsheets/04-Bonds.xlsx)
+[Open Week 4 Spreadsheet](../spreadsheets/04-Bonds.xlsx)
 
 ### What the Spreadsheet Does 
 
