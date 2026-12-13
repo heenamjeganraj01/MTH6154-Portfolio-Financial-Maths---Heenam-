@@ -647,7 +647,7 @@ $$
 
 This spreadsheet compares how an initial investment grows using simple, compound and continuous interest. It calculates the final investment values, the effective annual interest rate and displays a line graph too comparing the three methods of interest to show them in effect side-by-side, where you are able to see how they act on your amount.
 
-### How to use the spreadsheet
+### How to use spreadsheet
 
 The light-blue cells are the inputs that can be changed:
 
@@ -664,7 +664,7 @@ They will also change the output displayed on the line graph:
 - **Line becomes steeper**: Investment grows faster, due to the interest rate increasing.
 - **Line becomes flatter**: Investment grows at a slower rate, because the interest rate has decreased. 
 
-### Understanding the results
+### What The Results Show
 
 Below I have listed the cells in Excel to show what each component does: 
 
